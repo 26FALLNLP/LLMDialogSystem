@@ -1,7 +1,7 @@
 {
  "scenario_id": "DK-CLR-02-A",
  "author": "DK",
- "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "text_source": "draft by Claude; generator=claude (kept under the team's mixed-generator decision)",
  "model_visible": {
   "dialogue_prefix": [
    {
@@ -120,6 +120,7 @@
   },
   "contrast_pair_id": "DK-CLR-02",
   "draft_info": {
+   "generator": "claude",
    "converted_from": "DK-CLR-02-A",
    "source_format": "NP-format specs/dialogues",
    "original_decision": "RECOMMEND"

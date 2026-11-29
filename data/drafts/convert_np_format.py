@@ -15,7 +15,17 @@ from pathlib import Path
 TYPE = {"CLR": "clear", "AMB": "ambiguous_reference", "REV": "revision", "SUG": "suggestion_acceptance"}
 SLOT = {"cuisine": "cuisine", "location": "location", "max_price": "max_price",
         "vegetarian": "vegetarian", "open_for_dinner": "dinner"}
-TEXT_SOURCE = "draft by Claude; wording to be regenerated with Qwen before testing"
+CLAUDE_TEXT = "draft by Claude; generator=claude (kept under the team's mixed-generator decision)"
+
+
+def text_source(batches):
+    """Describe who wrote the dialogue text, from the batch settings."""
+    gens = [b for b in batches if b.get("provider")]
+    if gens and all(b["provider"] == "ollama" for b in gens):
+        models = sorted({b["model"] for b in gens}); prompts = sorted({b.get("prompt_version") for b in gens})
+        return (f"generated with {', '.join(models)} via Ollama (prompt {', '.join(prompts)}, seeds recorded, "
+                f"digest {gens[0].get('model_digest', '')[:12]}); human-verified; generator=qwen"), "qwen"
+    return CLAUDE_TEXT, "claude"
 
 
 def price(p):
@@ -114,7 +124,7 @@ def replay(plan):
     return active, superseded, not_acc, links, unresolved
 
 
-def convert(specs, dias, db, author):
+def convert(specs, dias, db, author, tsource=CLAUDE_TEXT, generator="claude"):
     out, groups, report = [], [], {"kept": [], "skipped": [], "notes": []}
     for sp in specs:
         sid = sp["scenario_id"]
@@ -152,7 +162,7 @@ def convert(specs, dias, db, author):
             ok = set(cands(db, active if not unres else hidden_full))
             if wrong and not (wrong & ok):
                 trap = True
-        info = {"converted_from": sid, "source_format": "NP-format specs/dialogues", "original_decision": sp["intended_decision"]}
+        info = {"generator": generator, "converted_from": sid, "source_format": "NP-format specs/dialogues", "original_decision": sp["intended_decision"]}
         if trap: info["suggestion_trap"] = True
         if unres:
             uturn, a = unres
@@ -188,7 +198,7 @@ def convert(specs, dias, db, author):
             if decision["should_ask"]:
                 ev["ambiguity_pair_id"] = f"{sid}-hidden-target"
             ev["draft_info"] = info
-            out.append({"scenario_id": vid, "author": author, "text_source": TEXT_SOURCE,
+            out.append({"scenario_id": vid, "author": author, "text_source": tsource,
                         "model_visible": {"dialogue_prefix": turns, "restaurant_database": "restaurants.json"},
                         "evaluation_only": ev})
             ids.append(vid)
@@ -205,21 +215,24 @@ def main():
     args = ap.parse_args()
     db = json.load(open(args.db, encoding="utf-8"))
     specs = json.load(open(args.specs, encoding="utf-8"))
-    dias = json.load(open(args.dialogues, encoding="utf-8"))["dialogues"]
+    dfile = json.load(open(args.dialogues, encoding="utf-8"))
+    dias = dfile["dialogues"]
+    tsource, generator = text_source(dfile.get("batches", []))
     author = specs[0]["scenario_id"].split("-")[0]
-    scs, groups, report = convert(specs, dias, db, author)
+    scs, groups, report = convert(specs, dias, db, author, tsource, generator)
     outdir = Path(args.out) / "scenarios"
     outdir.mkdir(parents=True, exist_ok=True)
     for sc in scs:
         (outdir / f"{sc['scenario_id']}.json").write_text(json.dumps(sc, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     dbhash = "sha256:" + hashlib.sha256(Path(args.db).read_bytes()).hexdigest()
     manifest = {"dataset_id": f"{author.lower()}-drafts-v1",
-                "purpose": f"{author} draft scenarios converted from NP format to nlp-quota-v3; under review, wording to be regenerated with Qwen.",
+                "purpose": f"{author} draft scenarios converted from NP format to nlp-quota-v3; dialogue text generator: {generator}.",
+                "generator": generator,
                 "scenario_count": len(scs), "catalog_count": len(db), "groups": groups, "database_version": dbhash}
     Path(args.out, "dataset-manifest.json").write_text(json.dumps(manifest, indent=1) + "\n", encoding="utf-8")
     report.update(source_scenarios=len(specs), kept_scenarios=len(report["kept"]), output_files=len(scs))
     Path(args.out, "conversion_report.json").write_text(json.dumps(report, indent=1) + "\n", encoding="utf-8")
-    print(f"{author}: {len(specs)} source -> {len(scs)} files in {len(groups)} groups; skipped {len(report['skipped'])}; notes {len(report['notes'])}")
+    print(f"{author} [{generator}]: {len(specs)} source -> {len(scs)} files in {len(groups)} groups; skipped {len(report['skipped'])}; notes {len(report['notes'])}")
 
 
 if __name__ == "__main__":
