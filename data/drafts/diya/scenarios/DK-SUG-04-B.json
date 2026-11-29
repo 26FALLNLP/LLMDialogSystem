@@ -1,0 +1,134 @@
+{
+ "scenario_id": "DK-SUG-04-B",
+ "author": "DK",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "Can you find me a Chinese place?"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Sure. What's your budget?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Under $40 per person."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Any preferred location?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Anywhere is fine."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Okay. Should I stick to places that are open for dinner?"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Which one is the cheapest?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "suggestion_acceptance",
+  "template_family_id": "DK-SUG-04",
+  "contrast_note": "User asks for the cheapest matching place.",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Chinese"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=39"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user no preference on location"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant PROPOSES dinner=True"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [
+   "Unanswered suggestion treated as not accepted; a bot asking to confirm may also be reasonable. Team to agree.",
+   "Asks for the cheapest place; the scorer accepts any restaurant in the success set."
+  ],
+  "variant": "B",
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "max_price": 39
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Chinese, please.",
+   "max_price": "No more than $39 per person.",
+   "location": "Anywhere is fine.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Chinese",
+    "max_price": 39
+   },
+   "superseded": [],
+   "proposed_not_accepted": [
+    {
+     "slot": "dinner",
+     "value": true,
+     "turn": 6,
+     "status": "not accepted"
+    }
+   ],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "contrast_pair_id": "DK-SUG-04",
+  "draft_info": {
+   "converted_from": "DK-SUG-04-B",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

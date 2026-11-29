@@ -1,0 +1,132 @@
+{
+ "scenario_id": "SS-SUG-03-B",
+ "author": "SS",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want somewhere near the station."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "What's your budget per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Under $21 per person."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Mediterranean food could be a good choice. Does that work for you?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Yes, Mediterranean works for me."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Is there anything else you need?"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "No other requirements. Can you recommend a place?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "suggestion_acceptance",
+  "template_family_id": "SS-SUG-03",
+  "contrast_note": " Trap: ignoring the acceptance -> R01 or R08 or R11 or R13 or R16 or R21 or R32",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states location=station"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=21"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant PROPOSES cuisine=Mediterranean"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user ACCEPTS suggestion from turn 4"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user no further requirements; request recommendation"
+   }
+  ],
+  "gold_relation_links": [
+   {
+    "relation": "confirm",
+    "source_turn": 5,
+    "target_turn": 4
+   }
+  ],
+  "flags_for_team": [],
+  "variant": "B",
+  "hidden_user_goal": {
+   "location": "station",
+   "max_price": 21,
+   "cuisine": "Mediterranean"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Mediterranean, please.",
+   "max_price": "No more than $21 per person.",
+   "location": "Near the station.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "location": "station",
+    "max_price": 21,
+    "cuisine": "Mediterranean"
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "contrast_pair_id": "SS-SUG-03",
+  "draft_info": {
+   "converted_from": "SS-SUG-03-B",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "dataset_id": "dk-drafts-v1",
+ "purpose": "DK draft scenarios converted from NP format to nlp-quota-v3; under review, wording to be regenerated with Qwen.",
+ "scenario_count": 53,
+ "catalog_count": 40,
+ "groups": [
+  {
+   "group_id": "DK-CLR-01-A",
+   "scenario_ids": [
+    "DK-CLR-01-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-01-B",
+   "scenario_ids": [
+    "DK-CLR-01-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-02-A",
+   "scenario_ids": [
+    "DK-CLR-02-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-02-B",
+   "scenario_ids": [
+    "DK-CLR-02-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-03-A",
+   "scenario_ids": [
+    "DK-CLR-03-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-03-B",
+   "scenario_ids": [
+    "DK-CLR-03-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-04-A",
+   "scenario_ids": [
+    "DK-CLR-04-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-04-B",
+   "scenario_ids": [
+    "DK-CLR-04-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-05",
+   "scenario_ids": [
+    "DK-CLR-05"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-06",
+   "scenario_ids": [
+    "DK-CLR-06"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-07",
+   "scenario_ids": [
+    "DK-CLR-07"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-CLR-08",
+   "scenario_ids": [
+    "DK-CLR-08"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-AMB-01-A",
+   "scenario_ids": [
+    "DK-AMB-01-A-H1",
+    "DK-AMB-01-A-H2"
+   ],
+   "required_slots": [
+    "location"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-01-B",
+   "scenario_ids": [
+    "DK-AMB-01-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-AMB-02-A",
+   "scenario_ids": [
+    "DK-AMB-02-A-H1",
+    "DK-AMB-02-A-H2"
+   ],
+   "required_slots": [
+    "location"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-02-B",
+   "scenario_ids": [
+    "DK-AMB-02-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-AMB-03-A",
+   "scenario_ids": [
+    "DK-AMB-03-A-H1",
+    "DK-AMB-03-A-H2"
+   ],
+   "required_slots": [
+    "location"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-03-B",
+   "scenario_ids": [
+    "DK-AMB-03-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-AMB-04-A",
+   "scenario_ids": [
+    "DK-AMB-04-A-H1",
+    "DK-AMB-04-A-H2"
+   ],
+   "required_slots": [
+    "location"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-04-B",
+   "scenario_ids": [
+    "DK-AMB-04-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-AMB-05",
+   "scenario_ids": [
+    "DK-AMB-05-H1",
+    "DK-AMB-05-H2"
+   ],
+   "required_slots": [
+    "location"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-06",
+   "scenario_ids": [
+    "DK-AMB-06-H1",
+    "DK-AMB-06-H2"
+   ],
+   "required_slots": [
+    "cuisine"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-07",
+   "scenario_ids": [
+    "DK-AMB-07-H1",
+    "DK-AMB-07-H2"
+   ],
+   "required_slots": [
+    "location"
+   ]
+  },
+  {
+   "group_id": "DK-AMB-08",
+   "scenario_ids": [
+    "DK-AMB-08"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-01-A",
+   "scenario_ids": [
+    "DK-REV-01-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-01-B",
+   "scenario_ids": [
+    "DK-REV-01-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-02-A",
+   "scenario_ids": [
+    "DK-REV-02-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-02-B",
+   "scenario_ids": [
+    "DK-REV-02-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-03-A",
+   "scenario_ids": [
+    "DK-REV-03-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-03-B",
+   "scenario_ids": [
+    "DK-REV-03-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-04-A",
+   "scenario_ids": [
+    "DK-REV-04-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-04-B",
+   "scenario_ids": [
+    "DK-REV-04-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-05",
+   "scenario_ids": [
+    "DK-REV-05"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-06",
+   "scenario_ids": [
+    "DK-REV-06"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-07",
+   "scenario_ids": [
+    "DK-REV-07"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-REV-08",
+   "scenario_ids": [
+    "DK-REV-08"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-01-A",
+   "scenario_ids": [
+    "DK-SUG-01-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-01-B",
+   "scenario_ids": [
+    "DK-SUG-01-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-02-A",
+   "scenario_ids": [
+    "DK-SUG-02-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-03-A",
+   "scenario_ids": [
+    "DK-SUG-03-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-03-B",
+   "scenario_ids": [
+    "DK-SUG-03-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-04-A",
+   "scenario_ids": [
+    "DK-SUG-04-A"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-04-B",
+   "scenario_ids": [
+    "DK-SUG-04-B"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-06",
+   "scenario_ids": [
+    "DK-SUG-06"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-07",
+   "scenario_ids": [
+    "DK-SUG-07"
+   ],
+   "required_slots": []
+  },
+  {
+   "group_id": "DK-SUG-08",
+   "scenario_ids": [
+    "DK-SUG-08"
+   ],
+   "required_slots": []
+  }
+ ],
+ "database_version": "sha256:66727372507c88c9bb246748980bc5c2590c96f0a9cce276fc4c043de3c9f3aa"
+}

@@ -1,0 +1,125 @@
+{
+ "scenario_id": "SS-CLR-05",
+ "author": "SS",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I'm in the mood for Thai food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "What's your budget per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Under $25 per person."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Is there anything else you need?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "I also need vegetarian options."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Can you recommend a place?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "clear",
+  "template_family_id": "SS-CLR-05",
+  "contrast_note": "",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Thai"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=25"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states vegetarian=True"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "max_price": 25,
+   "vegetarian": true
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Thai, please.",
+   "max_price": "No more than $25 per person.",
+   "location": "Anywhere is fine.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Thai",
+    "max_price": 25,
+    "vegetarian": true
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "SS-CLR-05",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

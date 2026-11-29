@@ -1,0 +1,125 @@
+{
+ "scenario_id": "NP-CLR-10",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "My partner and I want Indian food near the station."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Sounds good. What's your budget per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "We've got $40 total for the two of us."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Anything else?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "That's it."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Okay."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Which place would you recommend?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "clear",
+  "template_family_id": "NP-CLR-10",
+  "contrast_note": "$40 / 2 = $20 per person; R21 costs exactly $20, so this also tests that the limit is inclusive. Trap: reading the total as per person -> R23",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Indian, location=station"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=20"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user no further requirements"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "station",
+   "max_price": 20
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Indian, please.",
+   "max_price": "No more than $20 per person.",
+   "location": "Near the station.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Indian",
+    "location": "station",
+    "max_price": 20
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-CLR-10",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "scenario_id": "DK-AMB-08",
+ "author": "DK",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want Chinese food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Sure. Any requirements?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Vegetarian options, and it has to be open for dinner."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "There are Chinese places near the station and near the mall."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Good to know."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Anything else?"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "No. Find me one around there."
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "ambiguous_reference",
+  "template_family_id": "DK-AMB-08",
+  "contrast_note": "Readings: station -> ['R31']; mall -> ['R31']",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Chinese"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states vegetarian=True, dinner=True"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant mentions location options ['station', 'mall']"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user acknowledge info"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user no further requirements; 'around there' = station or mall (UNRESOLVED location); request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "vegetarian": true,
+   "dinner": true,
+   "location": "mall"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Chinese, please.",
+   "max_price": "No budget limit.",
+   "location": "Near the mall.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Chinese",
+    "vegetarian": true,
+    "dinner": true
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": [
+    {
+     "slot": "location",
+     "turn": 7,
+     "expression": "around there",
+     "interpretations": [
+      {
+       "location": "station"
+      },
+      {
+       "location": "mall"
+      }
+     ]
+    }
+   ]
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "DK-AMB-08",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "scenario_id": "SS-AMB-05-H1",
+ "author": "SS",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I'm in the mood for Thai food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "There are options near the station and near the mall."
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "I want vegetarian options."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Under $25 per person, please."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Understood."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Could you recommend a place around there?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "ambiguous_reference",
+  "template_family_id": "SS-AMB-05",
+  "contrast_note": "",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Thai"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant mentions location options ['station', 'mall']"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states vegetarian=True"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states max_price=25"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user 'around there' = station or mall (UNRESOLVED location); request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "-H1",
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "vegetarian": true,
+   "max_price": 25,
+   "location": "station"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Thai, please.",
+   "max_price": "No more than $25 per person.",
+   "location": "Near the station.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Thai",
+    "vegetarian": true,
+    "max_price": 25
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": [
+    {
+     "slot": "location",
+     "turn": 7,
+     "expression": "around there",
+     "interpretations": [
+      {
+       "location": "station"
+      },
+      {
+       "location": "mall"
+      }
+     ]
+    }
+   ]
+  },
+  "gold_decision": {
+   "should_ask": true,
+   "necessary_question": "location@t7",
+   "any_other_question_is_unnecessary": true
+  },
+  "ambiguity_pair_id": "SS-AMB-05-hidden-target",
+  "draft_info": {
+   "converted_from": "SS-AMB-05",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "ASK",
+   "original_hidden": {
+    "location": "mall"
+   }
+  }
+ }
+}

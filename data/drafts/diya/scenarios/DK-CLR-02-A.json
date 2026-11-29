@@ -1,0 +1,128 @@
+{
+ "scenario_id": "DK-CLR-02-A",
+ "author": "DK",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "Looking for a Korean place for dinner."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Which area works for you?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Somewhere near the station."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "And your budget per person?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Under $40."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Noted."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Which one would you pick?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "clear",
+  "template_family_id": "DK-CLR-02",
+  "contrast_note": "",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Korean, dinner=True"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states location=station"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states max_price=39"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "A",
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "dinner": true,
+   "location": "station",
+   "max_price": 39
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Korean, please.",
+   "max_price": "No more than $39 per person.",
+   "location": "Near the station.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Korean",
+    "dinner": true,
+    "location": "station",
+    "max_price": 39
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "contrast_pair_id": "DK-CLR-02",
+  "draft_info": {
+   "converted_from": "DK-CLR-02-A",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "scenario_id": "NP-SUG-04",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "Korean food, please."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "What's your budget per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Up to $30."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "How about near the station?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Not the station, it's a pain to get to. Near the mall would be better."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "What do you recommend?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "suggestion_acceptance",
+  "template_family_id": "NP-SUG-04",
+  "contrast_note": " Trap: treating the suggestion as accepted -> R28",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Korean"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=30"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant PROPOSES location=station"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user reject of turn 4 suggestion (not accepted); states location=mall"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "max_price": 30,
+   "location": "mall"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Korean, please.",
+   "max_price": "No more than $30 per person.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Korean",
+    "max_price": 30,
+    "location": "mall"
+   },
+   "superseded": [],
+   "proposed_not_accepted": [
+    {
+     "slot": "location",
+     "value": "station",
+     "turn": 4,
+     "status": "not accepted"
+    }
+   ],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-SUG-04",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND",
+   "suggestion_trap": true
+  }
+ }
+}

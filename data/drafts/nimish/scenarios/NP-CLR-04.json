@@ -1,0 +1,127 @@
+{
+ "scenario_id": "NP-CLR-04",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "Need a spot for dinner with a couple of coworkers."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Any cuisine in mind?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Mediterranean, I think. Hummus, falafel, that kind of thing."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Which area works best?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Near the mall, and none of us want to spend more than $20."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Okay."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Got a recommendation?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "clear",
+  "template_family_id": "NP-CLR-04",
+  "contrast_note": "",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states dinner=True"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks cuisine"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states cuisine=Mediterranean"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states location=mall, max_price=20"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "dinner": true,
+   "cuisine": "Mediterranean",
+   "location": "mall",
+   "max_price": 20
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Mediterranean, please.",
+   "max_price": "No more than $20 per person.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "dinner": true,
+    "cuisine": "Mediterranean",
+    "location": "mall",
+    "max_price": 20
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-CLR-04",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}
