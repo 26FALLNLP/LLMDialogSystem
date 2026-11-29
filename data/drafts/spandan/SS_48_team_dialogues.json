@@ -1,0 +1,4315 @@
+{
+  "batches": [
+    {
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "temperature": 0.7,
+      "prompt_version": "v2",
+      "generated_at": "2026-10-10 15:09:57",
+      "base_seed": 42,
+      "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "scenarios": 36,
+      "file": "SS_dialogues.json"
+    },
+    {
+      "provider": "ollama",
+      "model": "qwen2.5:7b",
+      "temperature": 0.7,
+      "prompt_version": "v3",
+      "generated_at": "2026-11-23 15:44:35",
+      "base_seed": 42,
+      "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "scenarios": 12,
+      "file": "SS_new12_dialogues.json"
+    },
+    {
+      "conversion": "moved to team database",
+      "time": "2026-11-23 17:26:53"
+    }
+  ],
+  "dialogues": {
+    "SS-CLR-01": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Chinese food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $20 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Which area do you prefer?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I'd like something near the mall."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-02": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for Italian food near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $21 per person, please."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I also need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-03": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I need somewhere open for dinner."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want Italian food."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Do you have a preference for an area?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want it near the station."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-04": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Japanese food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Do you have a preference for an area?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I'd prefer something near the mall."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Yes, I need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-05": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $25 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I also need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-06": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for some Korean food, and it should be near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Sure thing! Do you have a budget per person in mind?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $30 per person would be great."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No other requirements."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-07": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a place that is open for dinner and is near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I don't have a preference for the type of food."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "How much are you planning to spend per person?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want to keep it under $30 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-08": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Mediterranean food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Do you have a preference for any area?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I don't mind the area."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Yes, I need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 2,
+      "regenerations": 0
+    },
+    "SS-CLR-09": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Mexican food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $25 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Do you have a preference for any area?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No preference for the area."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-AMB-01-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "We have options near the station and near the mall. Let me know if you need more details."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Good to know."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you're looking for?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and under $25 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend something over that side?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-AMB-01-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "We have options near the station and near the mall. Let me know if you need more details."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Good to know."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you're looking for?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and under $50 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend something over that side?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "We have options near the station and near the mall. Let me know if you need more details."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Good to know."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you're looking for?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and under $50 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Over that side, you know where I mean, and can you recommend a place?"
+        }
+      ],
+      "synced_from": "SS-AMB-01-A"
+    },
+    "SS-AMB-02-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "Just spent some time at the station in the morning."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Thai food, please."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and under $30 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "I'm heading to the mall this afternoon, just to let you know."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place somewhere in the area I mentioned earlier?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-AMB-02-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "Just spent some time at the station in the morning."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Thai food, please."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and a place that's open for dinner."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "I'm heading to the mall this afternoon, just to let you know."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place somewhere in the area I mentioned earlier?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "Just spent some time at the station in the morning."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for tonight?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Thai food would be great."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Do you need anything else, like a specific area or vegetarian options?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and a place that's open for dinner."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "On my way to the mall this afternoon."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place in the area I mentioned earlier?"
+        }
+      ],
+      "synced_from": "SS-AMB-02-A"
+    },
+    "SS-AMB-03-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "My office is by the station, and my friend's dorm is near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want Italian food."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I also need somewhere open for dinner."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place near there?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 2,
+      "regenerations": 0
+    },
+    "SS-AMB-03-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "My office is by the station, and my friend's dorm is near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want Italian food."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I also need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place near there?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 46,
+      "tries": 5,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "My office is by the station, and my friend's dorm is near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want Italian food."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I also need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place near there?"
+        }
+      ],
+      "synced_from": "SS-AMB-03-A"
+    },
+    "SS-AMB-04": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want something near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "We have options for Thai, Korean, and Japanese food."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "What other options are there?"
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "We also have Indian and Italian food."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options and under $25 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Let's go with the second one. Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-AMB-05": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "There are options near the station and near the mall."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want vegetarian options."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Under $25 per person, please."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Could you recommend a place around there?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-AMB-06": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Japanese food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "There are Japanese options near the station and near the mall."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I need a place that's open for dinner."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Budget doesn't matter to me."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place over that side?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 44,
+      "tries": 3,
+      "regenerations": 0
+    },
+    "SS-REV-01": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a Korean place near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Up to $25 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Actually, I changed my mind. I want Indian food instead."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-REV-02": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want Italian food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Do you have a preference for a specific area?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want a place near the mall."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want a place that is open for dinner."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Actually, let's do Chinese food instead."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Sure thing."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-03": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Japanese food and it should be near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Sure thing! Do you have a budget in mind per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I was thinking under $23 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Actually, I changed my mind. I want it to be under $40 per person instead."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-04": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a Thai place near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want to keep it under $35 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Actually, let's make it under $25 per person instead."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-05": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Japanese food with vegetarian options."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Do you have a preferred area in mind?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I'd prefer something near the station."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Actually, let's make it near the mall instead."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Sure thing."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-06": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a Korean restaurant that's open for dinner."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Do you have a preferred area?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "It should be near the mall."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Under $35 per person, please."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Actually, I'd prefer a place near the station instead."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-07": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for an Italian restaurant near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $21 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I need a place that's open for dinner."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "On second thought, I don't need a place that's open for dinner anymore."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-08": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for Japanese food near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $30 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Do you have any dietary needs?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No, nothing special."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Actually, I do need vegetarian options after all."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Sure."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-09": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want Mexican food near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $30 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Actually, let's do Italian food instead, and I also need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Sure thing."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 44,
+      "tries": 3,
+      "regenerations": 0
+    },
+    "SS-SUG-01-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Indian food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about near the station? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Hmm, not sure."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-SUG-01-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Indian food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about near the station? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Yes, the station works for me."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Indian food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about near the station? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Yes, the station works for me."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I also need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "synced_from": "SS-SUG-01-A"
+    },
+    "SS-SUG-02-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a Thai place near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about a Thai restaurant that is open for dinner? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I'll think about it."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it. Do you have a budget in mind per person?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No, not really."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-SUG-02-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a Thai place near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about a Thai restaurant that is open for dinner? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Yes, open for dinner works for me."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it. Do you have a budget in mind per person?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No, not really."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for a Thai place near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about a Thai restaurant that opens for dinner? Does that work?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Yes, open for dinner works for me."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Great! Do you have a budget per person in mind?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Not really, I don't mind."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "synced_from": "SS-SUG-02-A"
+    },
+    "SS-SUG-03-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want somewhere near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $21 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Mediterranean food could be a good choice. Does that work for you?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Maybe, I'm not sure yet."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "No other requirements. Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-SUG-03-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want somewhere near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $21 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Mediterranean food could be a good choice. Does that work for you?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Yes, Mediterranean works for me."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "No other requirements. Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want somewhere near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $21 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Mediterranean food could be a good choice. Does that work for you?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Yes, Mediterranean works for me."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "No, that's it. Can you recommend a place?"
+        }
+      ],
+      "synced_from": "SS-SUG-03-A"
+    },
+    "SS-SUG-04": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Italian food with vegetarian options."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Sure! What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $30 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "How about near the mall? Does that work for you?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No, not near the mall. I'd like somewhere near the station."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 46,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-SUG-05": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Indian food and I need vegetarian options."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about near the station? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Is the station busy at night?"
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "It can get a bit crowded, yes."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "The price should be under $19 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place for me?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 2,
+      "regenerations": 0
+    },
+    "SS-SUG-06": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm looking for Italian food near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about a place that's open for dinner? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I need something under $20 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I don't have any other requirements."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 2,
+      "regenerations": 0
+    },
+    "SS-CLR-10": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food and would like a place near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "We have $50 total for the two of us."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "No other requirements."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [
+        "turn 3: price 25 missing",
+        "turn 3: should say 'up to $25'"
+      ],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-CLR-11": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "A friend loved a Korean place last week, but I'm in the mood for Italian food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "Which area do you prefer?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Somewhere near the mall."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I need vegetarian options."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-CLR-12": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I need a place that is open for dinner."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What kind of food are you in the mood for?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want Italian food."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Which area do you prefer?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want something near the mall."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "What\u2019s your budget per person?"
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Under $30 per person."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Is there anything else you need?"
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "No, I think that\u2019s it. Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    },
+    "SS-AMB-07-A": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "Just got back from the station. I'm in the mood for some Japanese food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "There are a few Japanese places near the mall."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I need somewhere that's open for dinner."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "And under $28 per person, please."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Sure."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend something over there?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 2,
+      "regenerations": 0
+    },
+    "SS-AMB-07-B": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "Just got back from the station. I'm in the mood for some Japanese food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "There are a few Japanese places near the mall."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I need somewhere that's open for dinner."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "And under $40 per person, please."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Sure."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend something over there?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0,
+      "own_generated": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "Just got back from the station. Looking for a Japanese place."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "There are a few options near the mall. Try El Sabor or Guacamole Grill."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I need a place that\u2019s open for dinner."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "And under $40 per person, please."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Over there, can you recommend somewhere?"
+        }
+      ],
+      "synced_from": "SS-AMB-07-A"
+    },
+    "SS-AMB-08": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I need somewhere near the mall."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "We have Thai, Korean, and Italian food options available."
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "What other options do you have?"
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "We also offer Indian and Chinese cuisines."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I need vegetarian options, and under $40 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Let's go with the last one. Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-10": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I want Thai food and it should be near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I want it to be under $25 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Actually, I changed my mind. I want Korean food instead."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Sure."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "On second thought, let's go back to Thai."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Understood."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-REV-11": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Mediterranean food near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "I'm looking for something under $30 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Japanese sounds better tonight."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Sure thing."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 43,
+      "tries": 2,
+      "regenerations": 0
+    },
+    "SS-REV-12": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Italian food with vegetarian options."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about near the station? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Yes, the station works for me."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Great! What's your budget per person?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I'm looking for something under $30 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Actually, I'd prefer it to be near the mall instead."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Sure."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-SUG-10": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Indian food and vegetarian options."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about near the station? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Hmm, maybe."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "How about near the mall? Does that work for you?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Yes, the station works for me."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 45,
+      "tries": 4,
+      "regenerations": 0
+    },
+    "SS-SUG-11": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Thai food."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "How about a place that's open for dinner? Does that work for you?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Yes, open for dinner works for me."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Do you have a preference for which area?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "I want something near the mall and under $24 per person."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Got it."
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Actually, we'll eat earlier, so it doesn't need to be open for dinner."
+        },
+        {
+          "turn": 8,
+          "speaker": "bot",
+          "text": "Okay."
+        },
+        {
+          "turn": 9,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 5,
+      "regenerations": 0
+    },
+    "SS-SUG-12": {
+      "dialogue_prefix": [
+        {
+          "turn": 1,
+          "speaker": "user",
+          "text": "I'm in the mood for Italian food and it should be near the station."
+        },
+        {
+          "turn": 2,
+          "speaker": "bot",
+          "text": "What's your budget per person?"
+        },
+        {
+          "turn": 3,
+          "speaker": "user",
+          "text": "Under $30 per person."
+        },
+        {
+          "turn": 4,
+          "speaker": "bot",
+          "text": "Mediterranean food could be a good alternative. Does that work for you?"
+        },
+        {
+          "turn": 5,
+          "speaker": "user",
+          "text": "Yes, Mediterranean works for me."
+        },
+        {
+          "turn": 6,
+          "speaker": "bot",
+          "text": "Great!"
+        },
+        {
+          "turn": 7,
+          "speaker": "user",
+          "text": "Can you recommend a place?"
+        }
+      ],
+      "auto_warnings": [],
+      "human_verified": true,
+      "seed": 42,
+      "tries": 1,
+      "regenerations": 0
+    }
+  },
+  "review_log": [
+    {
+      "scenario_id": "SS-CLR-01",
+      "action": "verify",
+      "time": "2026-10-10 16:33:23"
+    },
+    {
+      "scenario_id": "SS-CLR-02",
+      "action": "verify",
+      "time": "2026-10-10 16:34:08"
+    },
+    {
+      "scenario_id": "SS-CLR-03",
+      "action": "verify",
+      "time": "2026-10-10 16:34:54"
+    },
+    {
+      "scenario_id": "SS-CLR-04",
+      "action": "edit",
+      "turn": 4,
+      "before": "Is there anything else you need, like vegan options?",
+      "after": "Is there anything else you need?",
+      "time": "2026-10-10 16:39:14"
+    },
+    {
+      "scenario_id": "SS-CLR-04",
+      "action": "verify",
+      "time": "2026-10-10 16:39:29"
+    },
+    {
+      "scenario_id": "SS-CLR-05",
+      "action": "verify",
+      "time": "2026-10-10 16:39:56"
+    },
+    {
+      "scenario_id": "SS-CLR-06",
+      "action": "edit",
+      "turn": 5,
+      "before": "No other requirements, just something tasty near campus.",
+      "after": "No other requirements.",
+      "time": "2026-10-10 16:41:21"
+    },
+    {
+      "scenario_id": "SS-CLR-06",
+      "action": "verify",
+      "time": "2026-10-10 16:41:28"
+    },
+    {
+      "scenario_id": "SS-CLR-07",
+      "action": "edit",
+      "turn": 1,
+      "before": "I'm looking for a place that opens after 10 pm and is near the harbor.",
+      "after": "I'm looking for a place that ois open after 10 pm and is near the harbor.",
+      "time": "2026-10-10 16:43:49"
+    },
+    {
+      "scenario_id": "SS-CLR-07",
+      "action": "edit",
+      "turn": 1,
+      "before": "I'm looking for a place that ois open after 10 pm and is near the harbor.",
+      "after": "I'm looking for a place that is open after 10 pm and is near the harbor.",
+      "time": "2026-10-10 16:44:31"
+    },
+    {
+      "scenario_id": "SS-CLR-07",
+      "action": "verify",
+      "time": "2026-10-10 16:44:32"
+    },
+    {
+      "scenario_id": "SS-CLR-08",
+      "action": "edit",
+      "turn": 2,
+      "before": "Do you have a preference for any area, or should I suggest somewhere general?",
+      "after": "Do you have a preference for any area?",
+      "time": "2026-10-10 16:45:18"
+    },
+    {
+      "scenario_id": "SS-CLR-08",
+      "action": "edit",
+      "turn": 4,
+      "before": "Is there anything else you need, like vegan options?",
+      "after": "Is there anything else you need?",
+      "time": "2026-10-10 16:45:38"
+    },
+    {
+      "scenario_id": "SS-CLR-08",
+      "action": "verify",
+      "time": "2026-10-10 16:45:50"
+    },
+    {
+      "scenario_id": "SS-CLR-09",
+      "action": "verify",
+      "time": "2026-10-10 16:46:11"
+    },
+    {
+      "scenario_id": "SS-AMB-01-A",
+      "action": "edit",
+      "turn": 7,
+      "before": "Over that side, you know where I mean, and can you recommend a place?",
+      "after": "Can you recommend something over that side?",
+      "time": "2026-10-10 16:49:35"
+    },
+    {
+      "scenario_id": "SS-AMB-01-A",
+      "action": "verify",
+      "time": "2026-10-10 16:49:38"
+    },
+    {
+      "scenario_id": "SS-AMB-01-B",
+      "action": "verify",
+      "time": "2026-10-10 16:49:58"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "action": "edit",
+      "turn": 4,
+      "before": "Is there anything else you need, like a specific price range or location?",
+      "after": "Is there anything else you need?",
+      "time": "2026-10-10 16:50:34"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "action": "verify",
+      "time": "2026-10-10 16:50:35"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "Yes, I want vegan options and a place that\u2019s open after 10 pm.",
+      "after": "I want vegan options and a place that's open after 10 pm.",
+      "time": "2026-10-10 16:58:54"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "action": "verify",
+      "time": "2026-10-10 16:58:57"
+    },
+    {
+      "scenario_id": "SS-AMB-03-A",
+      "action": "verify",
+      "time": "2026-10-10 16:59:12"
+    },
+    {
+      "scenario_id": "SS-AMB-03-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "I want vegan options.",
+      "after": "I also need vegan options.",
+      "time": "2026-10-10 16:59:39"
+    },
+    {
+      "scenario_id": "SS-AMB-03-B",
+      "action": "verify",
+      "time": "2026-10-10 16:59:41"
+    },
+    {
+      "scenario_id": "SS-AMB-04",
+      "action": "edit",
+      "turn": 7,
+      "before": "The second one, can you recommend a place?",
+      "after": "Let's go with the second one. Can you recommend a place?",
+      "time": "2026-10-10 17:00:54"
+    },
+    {
+      "scenario_id": "SS-AMB-04",
+      "action": "verify",
+      "time": "2026-10-10 17:01:04"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "action": "edit",
+      "turn": 2,
+      "before": "There are options near the harbor and near campus. Would you like to explore either area?",
+      "after": "There are options near the harbor and near campus.",
+      "time": "2026-10-10 17:01:46"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "action": "edit",
+      "turn": 7,
+      "before": "Around there, you know, could you recommend a place?",
+      "after": "Could you recommend a place around there?",
+      "time": "2026-10-10 17:02:00"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "action": "verify",
+      "time": "2026-10-10 17:02:01"
+    },
+    {
+      "scenario_id": "SS-AMB-06",
+      "action": "edit",
+      "turn": 2,
+      "before": "There are some good Vietnamese options near the harbor and near campus. Do you have a preference?",
+      "after": "There are Vietnamese options near the harbor and near campus.",
+      "time": "2026-10-10 17:02:46"
+    },
+    {
+      "scenario_id": "SS-AMB-06",
+      "action": "edit",
+      "turn": 7,
+      "before": "Over that side, can you recommend a place?",
+      "after": "Can you recommend a place over that side?",
+      "time": "2026-10-10 17:02:57"
+    },
+    {
+      "scenario_id": "SS-AMB-06",
+      "action": "verify",
+      "time": "2026-10-10 17:03:04"
+    },
+    {
+      "scenario_id": "SS-REV-01",
+      "action": "verify",
+      "time": "2026-10-10 17:03:19"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "action": "edit",
+      "turn": 4,
+      "before": "Is there anything else you need, like vegan options?",
+      "after": "Is there anything else you need?",
+      "time": "2026-10-10 17:04:07"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "action": "edit",
+      "turn": 7,
+      "before": "Actually, instead, I want Peruvian food.",
+      "after": "Actually, let's do Peruvian food instead.",
+      "time": "2026-10-10 17:04:16"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "action": "verify",
+      "time": "2026-10-10 17:04:18"
+    },
+    {
+      "scenario_id": "SS-REV-03",
+      "action": "verify",
+      "time": "2026-10-10 17:04:31"
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "action": "edit",
+      "turn": 5,
+      "before": "Instead, I'm now aiming for under $15 per person.",
+      "after": "Actually, let's make it under $15 per person instead.",
+      "time": "2026-10-10 17:04:53"
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "action": "verify",
+      "time": "2026-10-10 17:04:56"
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "action": "edit",
+      "turn": 5,
+      "before": "Instead, I'm thinking of somewhere near campus.",
+      "after": "Actually, let's make it near campus instead.",
+      "time": "2026-10-10 17:05:22"
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "action": "edit",
+      "turn": 1,
+      "before": "I'm in the mood for Vietnamese food and vegan options.",
+      "after": "I'm in the mood for Vietnamese food with vegan options.",
+      "time": "2026-10-10 17:05:32"
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "action": "verify",
+      "time": "2026-10-10 17:05:33"
+    },
+    {
+      "scenario_id": "SS-REV-06",
+      "action": "verify",
+      "time": "2026-10-10 17:05:47"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "action": "verify",
+      "time": "2026-10-10 17:06:03"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "action": "edit",
+      "turn": 5,
+      "before": "I have no preference about dietary options.",
+      "after": "No, nothing special.",
+      "time": "2026-10-10 17:06:29"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "action": "edit",
+      "turn": 7,
+      "before": "Actually, I want vegan options instead.",
+      "after": "Actually, I do need vegan options after all.",
+      "time": "2026-10-10 17:06:40"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "action": "verify",
+      "time": "2026-10-10 17:06:42"
+    },
+    {
+      "scenario_id": "SS-REV-09",
+      "action": "edit",
+      "turn": 1,
+      "before": "I want Mexican food and near the harbor.",
+      "after": "I want Mexican food near the harbor.",
+      "time": "2026-10-10 17:07:06"
+    },
+    {
+      "scenario_id": "SS-REV-09",
+      "action": "edit",
+      "turn": 5,
+      "before": "Actually, I want Greek food instead. And I want vegan options.",
+      "after": "Actually, let's do Greek food instead, and I also need vegan options.",
+      "time": "2026-10-10 17:07:33"
+    },
+    {
+      "scenario_id": "SS-REV-09",
+      "action": "verify",
+      "time": "2026-10-10 17:07:34"
+    },
+    {
+      "scenario_id": "SS-SUG-01-A",
+      "action": "verify",
+      "time": "2026-10-10 17:07:47"
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "action": "edit",
+      "turn": 3,
+      "before": "Sure, that sounds good.",
+      "after": "Yes, the harbor works for me.",
+      "time": "2026-10-10 17:08:09"
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "action": "verify",
+      "time": "2026-10-10 17:08:11"
+    },
+    {
+      "scenario_id": "SS-SUG-02-A",
+      "action": "verify",
+      "time": "2026-10-10 17:08:37"
+    },
+    {
+      "scenario_id": "SS-SUG-02-B",
+      "action": "edit",
+      "turn": 3,
+      "before": "Sure, that sounds good.",
+      "after": "Yes, open after 10 pm works for me.",
+      "time": "2026-10-10 17:10:04"
+    },
+    {
+      "scenario_id": "SS-SUG-02-B",
+      "action": "verify",
+      "time": "2026-10-10 17:10:06"
+    },
+    {
+      "scenario_id": "SS-SUG-03-A",
+      "action": "verify",
+      "time": "2026-10-10 17:10:17"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "Sure, that sounds good.",
+      "after": "Yes, Lebanese works for me.",
+      "time": "2026-10-10 17:10:35"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "action": "verify",
+      "time": "2026-10-10 17:10:43"
+    },
+    {
+      "scenario_id": "SS-SUG-04",
+      "action": "edit",
+      "turn": 5,
+      "before": "No, not near campus. I'd prefer something closer to the harbor.",
+      "after": "No, not near campus. I'd like somewhere near the harbor.",
+      "time": "2026-10-10 17:11:07"
+    },
+    {
+      "scenario_id": "SS-SUG-04",
+      "action": "edit",
+      "turn": 1,
+      "before": "I'm in the mood for Greek food and vegan options.",
+      "after": "I'm in the mood for Greek food with vegan options.",
+      "time": "2026-10-10 17:11:23"
+    },
+    {
+      "scenario_id": "SS-SUG-04",
+      "action": "verify",
+      "time": "2026-10-10 17:11:25"
+    },
+    {
+      "scenario_id": "SS-SUG-05",
+      "action": "verify",
+      "time": "2026-10-10 17:12:07"
+    },
+    {
+      "scenario_id": "SS-SUG-06",
+      "action": "verify",
+      "time": "2026-10-10 17:12:24"
+    },
+    {
+      "scenario_id": "SS-CLR-11",
+      "action": "edit",
+      "turn": "all",
+      "before": "Can you recommend a place?",
+      "after": "written by hand: generator returned 1 turn instead of 7",
+      "time": "2026-11-23 15:54:51"
+    },
+    {
+      "scenario_id": "SS-CLR-10",
+      "action": "edit",
+      "turn": 3,
+      "before": "Up to $25 per person.",
+      "after": "We have $50 total for the two of us.",
+      "time": "2026-11-23 15:58:37"
+    },
+    {
+      "scenario_id": "SS-CLR-10",
+      "action": "verify",
+      "time": "2026-11-23 15:58:57"
+    },
+    {
+      "scenario_id": "SS-CLR-11",
+      "action": "verify",
+      "time": "2026-11-23 16:01:25"
+    },
+    {
+      "scenario_id": "SS-CLR-12",
+      "action": "verify",
+      "time": "2026-11-23 16:01:44"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "action": "edit",
+      "turn": 2,
+      "before": "There are a few Mexican places near campus. La Taqueria, Quesadilla Queen, and El Taco Ranch.",
+      "after": "There are a few Mexican places near campus.",
+      "time": "2026-11-23 16:02:31"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "action": "edit",
+      "turn": 7,
+      "before": "Over there, do you have any recommendations?",
+      "after": "Can you recommend something over there?",
+      "time": "2026-11-23 16:02:50"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "action": "verify",
+      "time": "2026-11-23 16:02:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "And under $40 per person.",
+      "after": "And under $40 per person, please",
+      "time": "2026-11-23 16:03:45"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "And under $40 per person, please",
+      "after": "And under $40 per person please.",
+      "time": "2026-11-23 16:04:22"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "action": "verify",
+      "time": "2026-11-23 16:04:23"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "action": "edit",
+      "turn": 5,
+      "before": "The last one, and I want vegan options under $40 per person.",
+      "after": "i need vegan options, and under $40 per person.",
+      "time": "2026-11-23 16:06:49"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "action": "edit",
+      "turn": 7,
+      "before": "Can you recommend a place?",
+      "after": "Let's go with the last one. Can you recommend a place?",
+      "time": "2026-11-23 16:07:17"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "action": "verify",
+      "time": "2026-11-23 16:07:18"
+    },
+    {
+      "scenario_id": "SS-REV-10",
+      "action": "edit",
+      "turn": 7,
+      "before": "Actually, Korean food sounds good, but I want Thai food instead.",
+      "after": "On second thought, let's go back to Thai.",
+      "time": "2026-11-23 16:08:01"
+    },
+    {
+      "scenario_id": "SS-REV-10",
+      "action": "verify",
+      "time": "2026-11-23 16:08:02"
+    },
+    {
+      "scenario_id": "SS-REV-11",
+      "action": "edit",
+      "turn": 5,
+      "before": "Actually, I changed my mind. I'd prefer Vietnamese food instead.",
+      "after": "Vietnamese sounds better tonight.",
+      "time": "2026-11-23 16:09:00"
+    },
+    {
+      "scenario_id": "SS-REV-11",
+      "action": "verify",
+      "time": "2026-11-23 16:09:02"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "action": "edit",
+      "turn": 3,
+      "before": "That sounds good.",
+      "after": "Yes, the harbor works for me.",
+      "time": "2026-11-23 16:09:41"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "action": "edit",
+      "turn": 1,
+      "before": "I'm in the mood for Korean food and there should be vegan options.",
+      "after": "I'm in the mood for Korean food with vegan options.",
+      "time": "2026-11-23 16:10:01"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "action": "verify",
+      "time": "2026-11-23 16:10:02"
+    },
+    {
+      "scenario_id": "SS-SUG-10",
+      "action": "verify",
+      "time": "2026-11-23 16:10:20"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "action": "edit",
+      "turn": 3,
+      "before": "Yes, the harbor works for me.",
+      "after": "Yes, open after 10 pm works for me.",
+      "time": "2026-11-23 16:10:57"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "action": "verify",
+      "time": "2026-11-23 16:11:20"
+    },
+    {
+      "scenario_id": "SS-SUG-12",
+      "action": "edit",
+      "turn": 5,
+      "before": "Sure, Lebanese sounds good.",
+      "after": "Yes, Lebanese works for me.",
+      "time": "2026-11-23 16:11:53"
+    },
+    {
+      "scenario_id": "SS-SUG-12",
+      "action": "verify",
+      "time": "2026-11-23 16:11:55"
+    },
+    {
+      "scenario_id": "SS-CLR-02",
+      "action": "verify",
+      "time": "2026-11-23 19:33:06"
+    },
+    {
+      "scenario_id": "SS-CLR-03",
+      "action": "verify",
+      "time": "2026-11-23 19:33:18"
+    },
+    {
+      "scenario_id": "SS-CLR-04",
+      "action": "verify",
+      "time": "2026-11-23 19:33:35"
+    },
+    {
+      "scenario_id": "SS-AMB-01-A",
+      "action": "verify",
+      "time": "2026-11-23 19:34:21"
+    },
+    {
+      "scenario_id": "SS-AMB-01-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "I want vegetarian options and under $48 per person.",
+      "after": "I want vegetarian options and under $50 per person.",
+      "time": "2026-11-23 19:36:43"
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "action": "edit",
+      "turn": 5,
+      "before": "Actually, let's make it under $23 per person instead.",
+      "after": "Actually, let's make it under $25 per person instead.",
+      "time": "2026-11-23 19:36:43"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "action": "edit",
+      "turn": 3,
+      "before": "Under $29 per person.",
+      "after": "Under $30 per person.",
+      "time": "2026-11-23 19:36:43"
+    },
+    {
+      "scenario_id": "SS-SUG-03-A",
+      "action": "edit",
+      "turn": 3,
+      "before": "Under $20 per person.",
+      "after": "Under $21 per person.",
+      "time": "2026-11-23 19:36:43"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "action": "edit",
+      "turn": 3,
+      "before": "Under $20 per person.",
+      "after": "Under $21 per person.",
+      "time": "2026-11-23 19:36:43"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "action": "edit",
+      "turn": 5,
+      "before": "I want something near the mall and under $23 per person.",
+      "after": "I want something near the mall and under $24 per person.",
+      "time": "2026-11-23 19:36:43"
+    },
+    {
+      "scenario_id": "SS-AMB-01-B",
+      "action": "verify",
+      "time": "2026-11-23 19:37:02"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "action": "verify",
+      "time": "2026-11-23 19:37:21"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "action": "verify",
+      "time": "2026-11-23 19:37:38"
+    },
+    {
+      "scenario_id": "SS-AMB-03-A",
+      "action": "verify",
+      "time": "2026-11-23 19:38:00"
+    },
+    {
+      "scenario_id": "SS-AMB-03-B",
+      "action": "verify",
+      "time": "2026-11-23 19:38:13"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "action": "verify",
+      "time": "2026-11-23 19:38:24"
+    },
+    {
+      "scenario_id": "SS-REV-01",
+      "action": "verify",
+      "time": "2026-11-23 19:38:38"
+    },
+    {
+      "scenario_id": "SS-REV-03",
+      "action": "verify",
+      "time": "2026-11-23 19:38:50"
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "action": "verify",
+      "time": "2026-11-23 19:39:02"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "action": "edit",
+      "turn": 1,
+      "before": "I'm looking for a Italian restaurant near the station.",
+      "after": "I'm looking for an Italian restaurant near the station.",
+      "time": "2026-11-23 19:39:43"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "action": "verify",
+      "time": "2026-11-23 19:39:45"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "action": "verify",
+      "time": "2026-11-23 19:40:02"
+    },
+    {
+      "scenario_id": "SS-SUG-03-A",
+      "action": "verify",
+      "time": "2026-11-23 19:40:12"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "action": "verify",
+      "time": "2026-11-23 19:40:26"
+    },
+    {
+      "scenario_id": "SS-SUG-05",
+      "action": "verify",
+      "time": "2026-11-23 19:40:42"
+    },
+    {
+      "scenario_id": "SS-CLR-10",
+      "action": "verify",
+      "time": "2026-11-23 19:40:56"
+    },
+    {
+      "scenario_id": "SS-CLR-12",
+      "action": "verify",
+      "time": "2026-11-23 19:41:12"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "action": "verify",
+      "time": "2026-11-23 19:41:25"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "action": "edit",
+      "turn": 5,
+      "before": "And under $40 per person please.",
+      "after": "And under $40 per person, please.",
+      "time": "2026-11-23 19:41:56"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "action": "verify",
+      "time": "2026-11-23 19:42:12"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "action": "verify",
+      "time": "2026-11-23 19:42:26"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "action": "edit",
+      "turn": 7,
+      "before": "Actually, I no longer need a place that is open for dinner.",
+      "after": "Actually, we'll eat earlier, so it doesn't need to be open for dinner.",
+      "time": "2026-11-23 19:43:18"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "action": "verify",
+      "time": "2026-11-23 19:43:19"
+    }
+  ],
+  "cleanup_log": [
+    {
+      "scenario_id": "SS-AMB-01-A",
+      "turn": 5,
+      "before": "Actually, I want vegan options and under $25 per person.",
+      "after": "I want vegan options and under $25 per person."
+    },
+    {
+      "scenario_id": "SS-AMB-01-B",
+      "turn": 5,
+      "before": "Actually, I want vegan options and under $35 per person.",
+      "after": "I want vegan options and under $35 per person."
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "turn": 5,
+      "before": "Actually, I want a place that is open after 10 pm.",
+      "after": "I want a place that is open after 10 pm."
+    },
+    {
+      "scenario_id": "SS-REV-03",
+      "turn": 3,
+      "before": "Actually, I was thinking under $25 per person.",
+      "after": "I was thinking under $25 per person."
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "turn": 3,
+      "before": "Actually, I want to keep it under $35 per person.",
+      "after": "I want to keep it under $35 per person."
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "turn": 3,
+      "before": "Actually, I'd prefer something near the harbor.",
+      "after": "I'd prefer something near the harbor."
+    },
+    {
+      "scenario_id": "SS-REV-06",
+      "turn": 3,
+      "before": "Actually, it should be near campus.",
+      "after": "It should be near campus."
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "turn": 5,
+      "before": "Actually, I need a place that's open after 10 pm.",
+      "after": "I need a place that's open after 10 pm."
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "turn": 5,
+      "before": "Actually, I have no preference about dietary options.",
+      "after": "I have no preference about dietary options."
+    },
+    {
+      "scenario_id": "SS-SUG-01-A",
+      "turn": 5,
+      "before": "Actually, I want vegan options.",
+      "after": "I want vegan options."
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "turn": 5,
+      "before": "Actually, I want vegan options.",
+      "after": "I want vegan options."
+    },
+    {
+      "scenario_id": "SS-REV-10",
+      "turn": 3,
+      "before": "Actually, I want it to be under $25 per person.",
+      "after": "I want it to be under $25 per person."
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "turn": 3,
+      "before": "Actually, that sounds good.",
+      "after": "That sounds good."
+    }
+  ],
+  "conversion_log": [
+    {
+      "scenario_id": "SS-CLR-01",
+      "turn": 1,
+      "before": "I'm in the mood for Peruvian food.",
+      "after": "I'm in the mood for Chinese food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-01",
+      "turn": 5,
+      "before": "I'd like something near campus.",
+      "after": "I'd like something near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-02",
+      "turn": 1,
+      "before": "I'm looking for Greek food near the harbor.",
+      "after": "I'm looking for Italian food near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-02",
+      "turn": 3,
+      "before": "Under $30 per person, please.",
+      "after": "Under $21 per person, please.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-02",
+      "turn": 5,
+      "before": "I also need vegan options.",
+      "after": "I also need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-03",
+      "turn": 1,
+      "before": "I need somewhere open after 10 pm.",
+      "after": "I need somewhere open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-03",
+      "turn": 3,
+      "before": "I want Ethiopian food.",
+      "after": "I want Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-03",
+      "turn": 5,
+      "before": "I want it near the harbor.",
+      "after": "I want it near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-04",
+      "turn": 1,
+      "before": "I'm in the mood for Vietnamese food.",
+      "after": "I'm in the mood for Japanese food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-04",
+      "turn": 3,
+      "before": "I'd prefer something near the harbor.",
+      "after": "I'd prefer something near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-04",
+      "turn": 5,
+      "before": "Yes, I need vegan options.",
+      "after": "Yes, I need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-05",
+      "turn": 5,
+      "before": "I also need vegan options.",
+      "after": "I also need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-06",
+      "turn": 1,
+      "before": "I'm in the mood for some Korean food, and it should be near campus.",
+      "after": "I'm in the mood for some Korean food, and it should be near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-07",
+      "turn": 1,
+      "before": "I'm looking for a place that is open after 10 pm and is near the harbor.",
+      "after": "I'm looking for a place that is open for dinner and is near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-08",
+      "turn": 1,
+      "before": "I'm in the mood for Lebanese food.",
+      "after": "I'm in the mood for Mediterranean food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-08",
+      "turn": 5,
+      "before": "Yes, I need vegan options.",
+      "after": "Yes, I need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-01-A",
+      "turn": 2,
+      "before": "We have options near the harbor and near campus. Let me know if you need more details.",
+      "after": "We have options near the station and near the mall. Let me know if you need more details.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-01-A",
+      "turn": 5,
+      "before": "I want vegan options and under $25 per person.",
+      "after": "I want vegetarian options and under $25 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-01-B",
+      "turn": 2,
+      "before": "We have options near the harbor and near campus. Let me know if you need more details.",
+      "after": "We have options near the station and near the mall. Let me know if you need more details.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-01-B",
+      "turn": 5,
+      "before": "I want vegan options and under $35 per person.",
+      "after": "I want vegetarian options and under $48 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "turn": 1,
+      "before": "Just spent some time at the harbor in the morning.",
+      "after": "Just spent some time at the station in the morning.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "turn": 3,
+      "before": "Greek food, please.",
+      "after": "Thai food, please.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "turn": 5,
+      "before": "I want vegan options and under $30 per person.",
+      "after": "I want vegetarian options and under $30 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-A",
+      "turn": 7,
+      "before": "I'm heading to campus this afternoon, just to let you know.",
+      "after": "I'm heading to the mall this afternoon, just to let you know.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "turn": 1,
+      "before": "Just spent some time at the harbor in the morning.",
+      "after": "Just spent some time at the station in the morning.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "turn": 3,
+      "before": "Greek food, please.",
+      "after": "Thai food, please.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "turn": 5,
+      "before": "I want vegan options and a place that's open after 10 pm.",
+      "after": "I want vegetarian options and a place that's open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-02-B",
+      "turn": 7,
+      "before": "I'm heading to campus this afternoon, just to let you know.",
+      "after": "I'm heading to the mall this afternoon, just to let you know.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-03-A",
+      "turn": 1,
+      "before": "My office is by the harbor, and my friend's dorm is near campus.",
+      "after": "My office is by the station, and my friend's dorm is near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-03-A",
+      "turn": 3,
+      "before": "I want Peruvian food.",
+      "after": "I want Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-03-A",
+      "turn": 5,
+      "before": "I also need somewhere open after 10 pm.",
+      "after": "I also need somewhere open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-03-B",
+      "turn": 1,
+      "before": "My office is by the harbor, and my friend's dorm is near campus.",
+      "after": "My office is by the station, and my friend's dorm is near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-03-B",
+      "turn": 3,
+      "before": "I want Peruvian food.",
+      "after": "I want Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-03-B",
+      "turn": 5,
+      "before": "I also need vegan options.",
+      "after": "I also need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-04",
+      "turn": 1,
+      "before": "I want something near campus.",
+      "after": "I want something near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-04",
+      "turn": 2,
+      "before": "We have options for Thai, Korean, and Vietnamese food.",
+      "after": "We have options for Thai, Korean, and Japanese food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-04",
+      "turn": 4,
+      "before": "We also have Ethiopian and Greek food.",
+      "after": "We also have Indian and Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-04",
+      "turn": 5,
+      "before": "I want vegan options and under $25 per person.",
+      "after": "I want vegetarian options and under $25 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "turn": 1,
+      "before": "I'm in the mood for Ethiopian food.",
+      "after": "I'm in the mood for Thai food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "turn": 2,
+      "before": "There are options near the harbor and near campus.",
+      "after": "There are options near the station and near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "turn": 3,
+      "before": "I want vegan options.",
+      "after": "I want vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-05",
+      "turn": 5,
+      "before": "I don't mind the price.",
+      "after": "Under $25 per person, please.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-06",
+      "turn": 1,
+      "before": "I'm in the mood for Vietnamese food.",
+      "after": "I'm in the mood for Japanese food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-06",
+      "turn": 2,
+      "before": "There are Vietnamese options near the harbor and near campus.",
+      "after": "There are Japanese options near the station and near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-06",
+      "turn": 3,
+      "before": "I need a place that's open after 10 pm.",
+      "after": "I need a place that's open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-01",
+      "turn": 1,
+      "before": "I'm looking for a Korean place near campus.",
+      "after": "I'm looking for a Korean place near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-01",
+      "turn": 3,
+      "before": "Up to $20 per person.",
+      "after": "Up to $25 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-01",
+      "turn": 5,
+      "before": "Actually, I changed my mind. I want Ethiopian food instead.",
+      "after": "Actually, I changed my mind. I want Indian food instead.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "turn": 1,
+      "before": "I want Greek food.",
+      "after": "I want Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "turn": 3,
+      "before": "I want a place near campus.",
+      "after": "I want a place near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "turn": 5,
+      "before": "I want a place that is open after 10 pm.",
+      "after": "I want a place that is open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-02",
+      "turn": 7,
+      "before": "Actually, let's do Peruvian food instead.",
+      "after": "Actually, let's do Chinese food instead.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-03",
+      "turn": 1,
+      "before": "I'm in the mood for Lebanese food and it should be near campus.",
+      "after": "I'm in the mood for Japanese food and it should be near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-03",
+      "turn": 3,
+      "before": "I was thinking under $25 per person.",
+      "after": "I was thinking under $23 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "turn": 1,
+      "before": "I'm looking for a Thai place near campus.",
+      "after": "I'm looking for a Thai place near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-04",
+      "turn": 5,
+      "before": "Actually, let's make it under $15 per person instead.",
+      "after": "Actually, let's make it under $23 per person instead.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "turn": 1,
+      "before": "I'm in the mood for Vietnamese food with vegan options.",
+      "after": "I'm in the mood for Japanese food with vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "turn": 3,
+      "before": "I'd prefer something near the harbor.",
+      "after": "I'd prefer something near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-05",
+      "turn": 5,
+      "before": "Actually, let's make it near campus instead.",
+      "after": "Actually, let's make it near the mall instead.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-06",
+      "turn": 1,
+      "before": "I'm looking for a Korean restaurant that's open after 10 pm.",
+      "after": "I'm looking for a Korean restaurant that's open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-06",
+      "turn": 3,
+      "before": "It should be near campus.",
+      "after": "It should be near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-06",
+      "turn": 7,
+      "before": "Actually, I'd prefer a place near the harbor instead.",
+      "after": "Actually, I'd prefer a place near the station instead.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "turn": 1,
+      "before": "I'm looking for a Thai restaurant near the harbor.",
+      "after": "I'm looking for a Italian restaurant near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "turn": 3,
+      "before": "Under $25 per person.",
+      "after": "Under $21 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "turn": 5,
+      "before": "I need a place that's open after 10 pm.",
+      "after": "I need a place that's open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-07",
+      "turn": 7,
+      "before": "On second thought, I don't need a place that's open after 10 pm anymore.",
+      "after": "On second thought, I don't need a place that's open for dinner anymore.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "turn": 1,
+      "before": "I'm looking for Korean food near the harbor.",
+      "after": "I'm looking for Japanese food near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "turn": 3,
+      "before": "Under $25 per person.",
+      "after": "Under $29 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-08",
+      "turn": 7,
+      "before": "Actually, I do need vegan options after all.",
+      "after": "Actually, I do need vegetarian options after all.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-09",
+      "turn": 1,
+      "before": "I want Mexican food near the harbor.",
+      "after": "I want Mexican food near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-09",
+      "turn": 5,
+      "before": "Actually, let's do Greek food instead, and I also need vegan options.",
+      "after": "Actually, let's do Italian food instead, and I also need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-A",
+      "turn": 1,
+      "before": "I'm in the mood for Ethiopian food.",
+      "after": "I'm in the mood for Indian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-A",
+      "turn": 2,
+      "before": "How about near the harbor? Does that work for you?",
+      "after": "How about near the station? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-A",
+      "turn": 5,
+      "before": "I want vegan options.",
+      "after": "I want vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "turn": 1,
+      "before": "I'm in the mood for Ethiopian food.",
+      "after": "I'm in the mood for Indian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "turn": 2,
+      "before": "How about near the harbor? Does that work for you?",
+      "after": "How about near the station? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "turn": 3,
+      "before": "Yes, the harbor works for me.",
+      "after": "Yes, the station works for me.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-01-B",
+      "turn": 5,
+      "before": "I want vegan options.",
+      "after": "I want vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-02-A",
+      "turn": 1,
+      "before": "I'm looking for a Thai place near campus.",
+      "after": "I'm looking for a Thai place near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-02-A",
+      "turn": 2,
+      "before": "How about a Thai restaurant that stays open after 10 pm? Does that work for you?",
+      "after": "How about a Thai restaurant that is open for dinner? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-02-B",
+      "turn": 1,
+      "before": "I'm looking for a Thai place near campus.",
+      "after": "I'm looking for a Thai place near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-02-B",
+      "turn": 2,
+      "before": "How about a Thai restaurant that stays open after 10 pm? Does that work for you?",
+      "after": "How about a Thai restaurant that is open for dinner? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-02-B",
+      "turn": 3,
+      "before": "Yes, open after 10 pm works for me.",
+      "after": "Yes, open for dinner works for me.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-03-A",
+      "turn": 1,
+      "before": "I want somewhere near the harbor.",
+      "after": "I want somewhere near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-03-A",
+      "turn": 4,
+      "before": "Lebanese food could be a good choice. Does that work for you?",
+      "after": "Mediterranean food could be a good choice. Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "turn": 1,
+      "before": "I want somewhere near the harbor.",
+      "after": "I want somewhere near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "turn": 4,
+      "before": "Lebanese food could be a good choice. Does that work for you?",
+      "after": "Mediterranean food could be a good choice. Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-03-B",
+      "turn": 5,
+      "before": "Yes, Lebanese works for me.",
+      "after": "Yes, Mediterranean works for me.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-04",
+      "turn": 1,
+      "before": "I'm in the mood for Greek food with vegan options.",
+      "after": "I'm in the mood for Italian food with vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-04",
+      "turn": 4,
+      "before": "How about near campus? Does that work for you?",
+      "after": "How about near the mall? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-04",
+      "turn": 5,
+      "before": "No, not near campus. I'd like somewhere near the harbor.",
+      "after": "No, not near the mall. I'd like somewhere near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-05",
+      "turn": 1,
+      "before": "I'm in the mood for Peruvian food and I need vegan options.",
+      "after": "I'm in the mood for Indian food and I need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-05",
+      "turn": 2,
+      "before": "How about near the harbor? Does that work for you?",
+      "after": "How about near the station? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-05",
+      "turn": 3,
+      "before": "Is the harbor busy at night?",
+      "after": "Is the station busy at night?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-05",
+      "turn": 5,
+      "before": "The price should be under $30 per person.",
+      "after": "The price should be under $19 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-06",
+      "turn": 1,
+      "before": "I'm looking for Greek food near campus.",
+      "after": "I'm looking for Italian food near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-06",
+      "turn": 2,
+      "before": "How about a place that's open after 10 pm? Does that work for you?",
+      "after": "How about a place that's open for dinner? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-10",
+      "turn": 1,
+      "before": "I'm in the mood for Thai food and would like a place near the harbor.",
+      "after": "I'm in the mood for Thai food and would like a place near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-11",
+      "turn": 1,
+      "before": "A friend loved a Korean place last week, but I'm in the mood for Greek food.",
+      "after": "A friend loved a Korean place last week, but I'm in the mood for Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-11",
+      "turn": 3,
+      "before": "Somewhere near campus.",
+      "after": "Somewhere near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-11",
+      "turn": 5,
+      "before": "I need vegan options.",
+      "after": "I need vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-12",
+      "turn": 1,
+      "before": "I need a place that is open after 10 pm.",
+      "after": "I need a place that is open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-12",
+      "turn": 3,
+      "before": "I want Peruvian food.",
+      "after": "I want Italian food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-CLR-12",
+      "turn": 5,
+      "before": "I want something near campus.",
+      "after": "I want something near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "turn": 1,
+      "before": "Just got back from the harbor. I'm in the mood for some Mexican food.",
+      "after": "Just got back from the station. I'm in the mood for some Japanese food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "turn": 2,
+      "before": "There are a few Mexican places near campus.",
+      "after": "There are a few Japanese places near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "turn": 3,
+      "before": "I need somewhere that's open after 10 pm.",
+      "after": "I need somewhere that's open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-A",
+      "turn": 5,
+      "before": "And under $30 per person, please.",
+      "after": "And under $28 per person, please.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "turn": 1,
+      "before": "Just got back from the harbor. I'm in the mood for some Mexican food.",
+      "after": "Just got back from the station. I'm in the mood for some Japanese food.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "turn": 2,
+      "before": "There are a few Mexican places near campus.",
+      "after": "There are a few Japanese places near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-07-B",
+      "turn": 3,
+      "before": "I need somewhere that's open after 10 pm.",
+      "after": "I need somewhere that's open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "turn": 1,
+      "before": "I need somewhere near campus.",
+      "after": "I need somewhere near the mall.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "turn": 2,
+      "before": "We have Thai, Korean, and Greek food options available.",
+      "after": "We have Thai, Korean, and Italian food options available.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "turn": 4,
+      "before": "We also offer Ethiopian and Peruvian cuisines.",
+      "after": "We also offer Indian and Chinese cuisines.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-AMB-08",
+      "turn": 5,
+      "before": "i need vegan options, and under $40 per person.",
+      "after": "I need vegetarian options, and under $40 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-10",
+      "turn": 1,
+      "before": "I want Thai food and it should be near the harbor.",
+      "after": "I want Thai food and it should be near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-11",
+      "turn": 1,
+      "before": "I'm in the mood for Lebanese food near the harbor.",
+      "after": "I'm in the mood for Mediterranean food near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-11",
+      "turn": 5,
+      "before": "Vietnamese sounds better tonight.",
+      "after": "Japanese sounds better tonight.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "turn": 1,
+      "before": "I'm in the mood for Korean food with vegan options.",
+      "after": "I'm in the mood for Italian food with vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "turn": 2,
+      "before": "How about near the harbor? Does that work for you?",
+      "after": "How about near the station? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "turn": 3,
+      "before": "Yes, the harbor works for me.",
+      "after": "Yes, the station works for me.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-REV-12",
+      "turn": 7,
+      "before": "Actually, I'd prefer it to be near campus instead.",
+      "after": "Actually, I'd prefer it to be near the mall instead.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-10",
+      "turn": 1,
+      "before": "I'm in the mood for Ethiopian food and vegan options.",
+      "after": "I'm in the mood for Indian food and vegetarian options.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-10",
+      "turn": 2,
+      "before": "How about near the harbor? Does that work for you?",
+      "after": "How about near the station? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-10",
+      "turn": 4,
+      "before": "How about near campus? Does that work for you?",
+      "after": "How about near the mall? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-10",
+      "turn": 5,
+      "before": "Yes, the harbor works for me.",
+      "after": "Yes, the station works for me.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "turn": 2,
+      "before": "How about a place that's open after 10 pm? Does that work for you?",
+      "after": "How about a place that's open for dinner? Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "turn": 3,
+      "before": "Yes, open after 10 pm works for me.",
+      "after": "Yes, open for dinner works for me.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "turn": 5,
+      "before": "I want something near campus and under $20 per person.",
+      "after": "I want something near the mall and under $23 per person.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-11",
+      "turn": 7,
+      "before": "Actually, I no longer need a place that is open after 10 pm.",
+      "after": "Actually, I no longer need a place that is open for dinner.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-12",
+      "turn": 1,
+      "before": "I'm in the mood for Greek food and it should be near the harbor.",
+      "after": "I'm in the mood for Italian food and it should be near the station.",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-12",
+      "turn": 4,
+      "before": "Lebanese food could be a good alternative. Does that work for you?",
+      "after": "Mediterranean food could be a good alternative. Does that work for you?",
+      "time": "2026-11-23 17:26:53"
+    },
+    {
+      "scenario_id": "SS-SUG-12",
+      "turn": 5,
+      "before": "Yes, Lebanese works for me.",
+      "after": "Yes, Mediterranean works for me.",
+      "time": "2026-11-23 17:26:53"
+    }
+  ],
+  "database": "restaurants.json"
+}
