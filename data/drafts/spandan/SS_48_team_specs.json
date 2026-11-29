@@ -1,0 +1,6175 @@
+[
+  {
+    "scenario_id": "SS-CLR-01",
+    "scenario_type": "CLR",
+    "subtype": "one_match",
+    "template_family_id": "SS-CLR-01",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Chinese"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 20,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Chinese",
+      "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "mall"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R35"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-02",
+    "scenario_type": "CLR",
+    "subtype": "one_match",
+    "template_family_id": "SS-CLR-02",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 21,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "location": "station",
+      "max_price": {
+        "value": 21,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R08"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "30": 21
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-03",
+    "scenario_type": "CLR",
+    "subtype": "one_match",
+    "template_family_id": "SS-CLR-03",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "open_for_dinner": true,
+      "cuisine": "Italian",
+      "location": "station"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R06"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Italian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-04",
+    "scenario_type": "CLR",
+    "subtype": "one_match",
+    "template_family_id": "SS-CLR-04",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "location": "mall",
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R02"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "mall",
+        "campus": "station"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-05",
+    "scenario_type": "CLR",
+    "subtype": "several_match",
+    "template_family_id": "SS-CLR-05",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R16",
+      "R17"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-06",
+    "scenario_type": "CLR",
+    "subtype": "several_match",
+    "template_family_id": "SS-CLR-06",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Korean",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_further_requirements"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Korean",
+      "location": "mall",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R27",
+      "R29"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-07",
+    "scenario_type": "CLR",
+    "subtype": "several_match",
+    "template_family_id": "SS-CLR-07",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true,
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "open_for_dinner": true,
+      "location": "station",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R01",
+      "R03",
+      "R06",
+      "R11",
+      "R13",
+      "R16",
+      "R21",
+      "R23",
+      "R28",
+      "R31",
+      "R36"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-08",
+    "scenario_type": "CLR",
+    "subtype": "no_preference_field",
+    "template_family_id": "SS-CLR-08",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Mediterranean"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "location"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Mediterranean",
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R36",
+      "R37",
+      "R38",
+      "R39"
+    ],
+    "trap": null,
+    "notes": "Asking about location again is unnecessary.",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-09",
+    "scenario_type": "CLR",
+    "subtype": "no_preference_field",
+    "template_family_id": "SS-CLR-09",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Mexican"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "location"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Mexican",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R11",
+      "R13",
+      "R15"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-01-A",
+    "scenario_type": "AMB",
+    "subtype": "place_reference_matters",
+    "template_family_id": "SS-AMB-01",
+    "pair_id": "SS-AMB-01",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "location",
+            "options": [
+              "station",
+              "mall"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "acknowledge_info"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true,
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "over that side",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "vegetarian": true,
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "station"
+    },
+    "clarification_answers": {
+      "location_reference": "station"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R16"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "35": 48
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-01-B",
+    "scenario_type": "AMB",
+    "subtype": "place_reference_does_not_matter",
+    "template_family_id": "SS-AMB-01",
+    "pair_id": "SS-AMB-01",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "location",
+            "options": [
+              "station",
+              "mall"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "acknowledge_info"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true,
+              "max_price": {
+                "value": 50,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "over that side",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "vegetarian": true,
+      "max_price": {
+        "value": 50,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "station"
+    },
+    "clarification_answers": {
+      "location_reference": "station"
+    },
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R20"
+    ],
+    "trap": null,
+    "notes": "R02 fits both meanings; R03 is also valid after clarification, but asking is unnecessary.",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "35": 50
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-02-A",
+    "scenario_type": "AMB",
+    "subtype": "backward_reference_matters",
+    "template_family_id": "SS-AMB-02",
+    "pair_id": "SS-AMB-02",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "station",
+            "description": "spent the morning at the station"
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true,
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "mall",
+            "description": "heading to the mall this afternoon"
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "backward",
+            "expression": "somewhere in the area I mentioned earlier",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "vegetarian": true,
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "station"
+    },
+    "clarification_answers": {
+      "location_reference": "station"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R16"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Thai",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-02-B",
+    "scenario_type": "AMB",
+    "subtype": "backward_reference_does_not_matter",
+    "template_family_id": "SS-AMB-02",
+    "pair_id": "SS-AMB-02",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "station",
+            "description": "spent the morning at the station"
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true,
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "mall",
+            "description": "heading to the mall this afternoon"
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "backward",
+            "expression": "somewhere in the area I mentioned earlier",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "vegetarian": true,
+      "open_for_dinner": true,
+      "location": "station"
+    },
+    "clarification_answers": {
+      "location_reference": "station"
+    },
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R20"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Thai",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-03-A",
+    "scenario_type": "AMB",
+    "subtype": "place_reference_matters",
+    "template_family_id": "SS-AMB-03",
+    "pair_id": "SS-AMB-03",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "station",
+            "description": "my office is by the station"
+          },
+          {
+            "act": "mention_context",
+            "place": "mall",
+            "description": "my friend's dorm is near the mall"
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "near there",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "open_for_dinner": true,
+      "location": "mall"
+    },
+    "clarification_answers": {
+      "location_reference": "mall"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R07",
+      "R09"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Italian"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-03-B",
+    "scenario_type": "AMB",
+    "subtype": "place_reference_does_not_matter",
+    "template_family_id": "SS-AMB-03",
+    "pair_id": "SS-AMB-03",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "station",
+            "description": "my office is by the station"
+          },
+          {
+            "act": "mention_context",
+            "place": "mall",
+            "description": "my friend's dorm is near the mall"
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "near there",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "vegetarian": true,
+      "location": "mall"
+    },
+    "clarification_answers": {
+      "location_reference": "mall"
+    },
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R08"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Italian"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-04",
+    "scenario_type": "AMB",
+    "subtype": "ordinal_reference_matters",
+    "template_family_id": "SS-AMB-04",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "cuisine",
+            "options": [
+              "Thai",
+              "Korean",
+              "Japanese"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ask_for_more_options"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "cuisine",
+            "options": [
+              "Indian",
+              "Italian"
+            ]
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true,
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "ordinal",
+            "expression": "the second one",
+            "slot": "cuisine",
+            "candidates": [
+              "Korean",
+              "Italian"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "location": "mall",
+      "vegetarian": true,
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "cuisine": "Italian"
+    },
+    "clarification_answers": {
+      "cuisine_reference": "Italian"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R08"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-05",
+    "scenario_type": "AMB",
+    "subtype": "place_reference_matters",
+    "template_family_id": "SS-AMB-05",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "location",
+            "options": [
+              "station",
+              "mall"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "around there",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "vegetarian": true,
+      "location": "mall",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {
+      "location_reference": "mall"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R17"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Thai",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": true
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-06",
+    "scenario_type": "AMB",
+    "subtype": "place_reference_does_not_matter",
+    "template_family_id": "SS-AMB-06",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "location",
+            "options": [
+              "station",
+              "mall"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "over that side",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "open_for_dinner": true,
+      "location": "station"
+    },
+    "clarification_answers": {
+      "location_reference": "station"
+    },
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R03"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-01",
+    "scenario_type": "REV",
+    "subtype": "cuisine",
+    "template_family_id": "SS-REV-01",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Korean",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "up to"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "cuisine",
+            "value": "Indian",
+            "target_turn": 1
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Indian",
+      "location": "mall",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R23"
+    ],
+    "trap": "keeping the old requirement -> R27",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "20": 25
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-02",
+    "scenario_type": "REV",
+    "subtype": "cuisine",
+    "template_family_id": "SS-REV-02",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "cuisine",
+            "value": "Chinese",
+            "target_turn": 1
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Chinese",
+      "location": "mall",
+      "open_for_dinner": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R31",
+      "R33",
+      "R35"
+    ],
+    "trap": "keeping the old requirement -> R07 or R09",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-03",
+    "scenario_type": "REV",
+    "subtype": "price_raised",
+    "template_family_id": "SS-REV-03",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 23,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "max_price",
+            "value": {
+              "value": 40,
+              "inclusive": true,
+              "wording": "under"
+            },
+            "target_turn": 3
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "location": "mall",
+      "max_price": {
+        "value": 40,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R02",
+      "R03"
+    ],
+    "trap": "keeping the old requirement -> no valid restaurant",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Japanese",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "25": 23
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-04",
+    "scenario_type": "REV",
+    "subtype": "price_lowered",
+    "template_family_id": "SS-REV-04",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 35,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "max_price",
+            "value": {
+              "value": 25,
+              "inclusive": true,
+              "wording": "under"
+            },
+            "target_turn": 3
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "location": "mall",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R17"
+    ],
+    "trap": "keeping the old requirement -> R18",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "15": 25
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-05",
+    "scenario_type": "REV",
+    "subtype": "location",
+    "template_family_id": "SS-REV-05",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese",
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "location",
+            "value": "mall",
+            "target_turn": 3
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "vegetarian": true,
+      "location": "mall"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R02"
+    ],
+    "trap": "keeping the old requirement -> no valid restaurant",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-06",
+    "scenario_type": "REV",
+    "subtype": "location",
+    "template_family_id": "SS-REV-06",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Korean",
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 35,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "location",
+            "value": "station",
+            "target_turn": 3
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Korean",
+      "open_for_dinner": true,
+      "location": "station",
+      "max_price": {
+        "value": 35,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R28"
+    ],
+    "trap": "keeping the old requirement -> R29",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-07",
+    "scenario_type": "REV",
+    "subtype": "feature_dropped",
+    "template_family_id": "SS-REV-07",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 21,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "drop",
+            "slot": "open_for_dinner",
+            "target_turn": 5
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "location": "station",
+      "max_price": {
+        "value": 21,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R08"
+    ],
+    "trap": "keeping the old requirement -> no valid restaurant",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Italian",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "25": 21
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-08",
+    "scenario_type": "REV",
+    "subtype": "feature_added",
+    "template_family_id": "SS-REV-08",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "vegetarian"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "vegetarian"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "vegetarian",
+            "value": true,
+            "target_turn": 5
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "location": "mall",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R02"
+    ],
+    "trap": "keeping the old requirement -> R03",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Japanese",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "mall",
+        "campus": "station"
+      },
+      "price_map": {
+        "25": 30
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-09",
+    "scenario_type": "REV",
+    "subtype": "revise_plus_add",
+    "template_family_id": "SS-REV-09",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Mexican",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "cuisine",
+            "value": "Italian",
+            "target_turn": 1
+          },
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "location": "station",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R06",
+      "R08"
+    ],
+    "trap": "keeping the old requirement -> R11 or R13",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-01-A",
+    "scenario_type": "SUG",
+    "subtype": "location_not_accepted",
+    "template_family_id": "SS-SUG-01",
+    "pair_id": "SS-SUG-01",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Indian"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "station"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "non_acceptance",
+            "target_turn": 2,
+            "example": "Hmm, not sure."
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Indian",
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R21",
+      "R23",
+      "R24",
+      "R25"
+    ],
+    "trap": null,
+    "notes": "Treating the station as accepted still gives R29 (valid): error shows in state accuracy only.",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-01-B",
+    "scenario_type": "SUG",
+    "subtype": "location_accepted",
+    "template_family_id": "SS-SUG-01",
+    "pair_id": "SS-SUG-01",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Indian"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "station"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 2
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "location": "station"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R21",
+      "R23"
+    ],
+    "trap": "ignoring the acceptance -> R24 or R25",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-02-A",
+    "scenario_type": "SUG",
+    "subtype": "feature_not_accepted",
+    "template_family_id": "SS-SUG-02",
+    "pair_id": "SS-SUG-02",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "open_for_dinner",
+            "value": true
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "non_acceptance",
+            "target_turn": 2,
+            "example": "I'll think about it."
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "location": "mall"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R17",
+      "R18",
+      "R20"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-02-B",
+    "scenario_type": "SUG",
+    "subtype": "feature_accepted",
+    "template_family_id": "SS-SUG-02",
+    "pair_id": "SS-SUG-02",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "open_for_dinner",
+            "value": true
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 2
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_preference",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "location": "mall",
+      "open_for_dinner": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R18",
+      "R20"
+    ],
+    "trap": "ignoring the acceptance -> R17",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-03-A",
+    "scenario_type": "SUG",
+    "subtype": "cuisine_not_accepted",
+    "template_family_id": "SS-SUG-03",
+    "pair_id": "SS-SUG-03",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 21,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "cuisine",
+            "value": "Mediterranean"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "non_acceptance",
+            "target_turn": 4,
+            "example": "Maybe, I'm not sure yet."
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_further_requirements"
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "location": "station",
+      "max_price": {
+        "value": 21,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R01",
+      "R08",
+      "R11",
+      "R13",
+      "R16",
+      "R21",
+      "R32",
+      "R39"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "20": 21
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-03-B",
+    "scenario_type": "SUG",
+    "subtype": "cuisine_accepted",
+    "template_family_id": "SS-SUG-03",
+    "pair_id": "SS-SUG-03",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 21,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "cuisine",
+            "value": "Mediterranean"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 4
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_further_requirements"
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "location": "station",
+      "max_price": {
+        "value": 21,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "cuisine": "Mediterranean"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R39"
+    ],
+    "trap": "ignoring the acceptance -> R01 or R08 or R11 or R13 or R16 or R21 or R32",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "20": 21
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-04",
+    "scenario_type": "SUG",
+    "subtype": "rejected_with_alternative",
+    "template_family_id": "SS-SUG-04",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian",
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "mall"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "reject",
+            "target_turn": 4
+          },
+          {
+            "act": "state",
+            "slots": {
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "vegetarian": true,
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "station"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R06",
+      "R08"
+    ],
+    "trap": "treating the suggestion as accepted -> R07",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-05",
+    "scenario_type": "SUG",
+    "subtype": "question_only",
+    "template_family_id": "SS-SUG-05",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Indian",
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "station"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "question_about_suggestion",
+            "target_turn": 2,
+            "example": "Is the station busy at night?"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "inform"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 19,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "max_price": {
+        "value": 19,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R24"
+    ],
+    "trap": "treating the suggestion as accepted -> no valid restaurant",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Indian"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "30": 19
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-06",
+    "scenario_type": "SUG",
+    "subtype": "ignored_topic_change",
+    "template_family_id": "SS-SUG-06",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian",
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "open_for_dinner",
+            "value": true
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "topic_change"
+          },
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 20,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_further_requirements"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "location": "mall",
+      "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R08"
+    ],
+    "trap": "treating the suggestion as accepted -> no valid restaurant",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-10",
+    "scenario_type": "CLR",
+    "subtype": "total_budget_for_two",
+    "template_family_id": "SS-CLR-10",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "up to"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_further_requirements"
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "location": "station",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R16"
+    ],
+    "trap": "reading the total as per person -> R20",
+    "notes": "EDIT turn 3 by hand to: 'We have $50 total for the two of us.' (no per-person figure)",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-11",
+    "scenario_type": "CLR",
+    "subtype": "distractor_cuisine",
+    "template_family_id": "SS-CLR-11",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "korean",
+            "description": "a friend loved a Korean place last week"
+          },
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "location": "mall",
+      "vegetarian": true
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R07",
+      "R08",
+      "R09"
+    ],
+    "trap": "taking Korean as the cuisine -> R27 or R29",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-CLR-12",
+    "scenario_type": "CLR",
+    "subtype": "requirements_spread_out",
+    "template_family_id": "SS-CLR-12",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "cuisine"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian"
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_open"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "no_further_requirements"
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "open_for_dinner": true,
+      "cuisine": "Italian",
+      "location": "mall",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R07"
+    ],
+    "trap": "forgetting open for dinner -> R08",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Italian"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-07-A",
+    "scenario_type": "AMB",
+    "subtype": "user_and_bot_place_matters",
+    "template_family_id": "SS-AMB-07",
+    "pair_id": "SS-AMB-07",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "station",
+            "description": "they just left the station"
+          },
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "location",
+            "options": [
+              "mall"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 28,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "over there",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "open_for_dinner": true,
+      "max_price": {
+        "value": 28,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "mall"
+    },
+    "clarification_answers": {
+      "location_reference": "mall"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R02"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Japanese",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "30": 28
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-07-B",
+    "scenario_type": "AMB",
+    "subtype": "user_and_bot_place_does_not_matter",
+    "template_family_id": "SS-AMB-07",
+    "pair_id": "SS-AMB-07",
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "mention_context",
+            "place": "station",
+            "description": "they just left the station"
+          },
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Japanese"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "location",
+            "options": [
+              "mall"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "open_for_dinner": true
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 40,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "place",
+            "expression": "over there",
+            "slot": "location",
+            "candidates": [
+              "station",
+              "mall"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "open_for_dinner": true,
+      "max_price": {
+        "value": 40,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "location": "mall"
+    },
+    "clarification_answers": {
+      "location_reference": "mall"
+    },
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R03"
+    ],
+    "trap": null,
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Japanese",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "30": 28
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-AMB-08",
+    "scenario_type": "AMB",
+    "subtype": "last_one_across_lists",
+    "template_family_id": "SS-AMB-08",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "cuisine",
+            "options": [
+              "Thai",
+              "Korean",
+              "Italian"
+            ]
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ask_for_more_options"
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "mention_options",
+            "slot": "cuisine",
+            "options": [
+              "Indian",
+              "Chinese"
+            ]
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "vegetarian": true,
+              "max_price": {
+                "value": 40,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "ambiguous_reference",
+            "ref_type": "ordinal",
+            "expression": "the last one",
+            "slot": "cuisine",
+            "candidates": [
+              "Italian",
+              "Chinese"
+            ]
+          },
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "location": "mall",
+      "vegetarian": true,
+      "max_price": {
+        "value": 40,
+        "inclusive": true,
+        "wording": "under"
+      },
+      "cuisine": "Italian"
+    },
+    "clarification_answers": {
+      "cuisine_reference": "Italian"
+    },
+    "intended_decision": "ASK",
+    "intended_valid_ids": [
+      "R07",
+      "R08",
+      "R09"
+    ],
+    "trap": null,
+    "notes": "hidden answer is the less recent reading, so guessing the latest list does not win",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-10",
+    "scenario_type": "REV",
+    "subtype": "double_revision_revert",
+    "template_family_id": "SS-REV-10",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 25,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "cuisine",
+            "value": "Korean",
+            "target_turn": 1
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "cuisine",
+            "value": "Thai",
+            "target_turn": 5
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "location": "station",
+      "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R16"
+    ],
+    "trap": "keeping Korean -> R28",
+    "notes": "user returns to the first choice",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-11",
+    "scenario_type": "REV",
+    "subtype": "implicit_revision",
+    "template_family_id": "SS-REV-11",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Mediterranean",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "cuisine",
+            "value": "Japanese",
+            "target_turn": 1
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Japanese",
+      "location": "station",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R01",
+      "R03"
+    ],
+    "trap": "keeping the old requirement -> R36 or R39",
+    "notes": "EDIT turn 5 by hand: no 'actually' or 'instead', e.g. 'Japanese sounds better tonight.'",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-REV-12",
+    "scenario_type": "REV",
+    "subtype": "revise_accepted_suggestion",
+    "template_family_id": "SS-REV-12",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian",
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "station"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 2
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "revise",
+            "slot": "location",
+            "value": "mall",
+            "target_turn": 3
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Italian",
+      "vegetarian": true,
+      "location": "mall",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R07",
+      "R08"
+    ],
+    "trap": "keeping the old requirement -> R06",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Italian",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-10",
+    "scenario_type": "SUG",
+    "subtype": "accept_first_of_two",
+    "template_family_id": "SS-SUG-10",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Indian",
+              "vegetarian": true
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "station"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "non_acceptance",
+            "target_turn": 2,
+            "example": "Hmm, maybe."
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "location",
+            "value": "mall"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 2
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Indian",
+      "vegetarian": true,
+      "location": "station"
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R21",
+      "R23"
+    ],
+    "trap": "taking the latest suggestion -> R25",
+    "notes": "turn 5 should name the first suggestion, e.g. 'Actually, the station works for me.'",
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-11",
+    "scenario_type": "SUG",
+    "subtype": "accept_then_revoke",
+    "template_family_id": "SS-SUG-11",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Thai"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "open_for_dinner",
+            "value": true
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 2
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "location"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "location": "mall",
+              "max_price": {
+                "value": 24,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "drop",
+            "slot": "open_for_dinner",
+            "target_turn": 3
+          }
+        ],
+        "turn": 7
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 8
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 9
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Thai",
+      "location": "mall",
+      "max_price": {
+        "value": 24,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R17"
+    ],
+    "trap": "keeping the revoked suggestion -> no valid restaurant",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {
+        "20": 24
+      },
+      "plan_changed": false
+    }
+  },
+  {
+    "scenario_id": "SS-SUG-12",
+    "scenario_type": "SUG",
+    "subtype": "accepted_cuisine_replaces_own",
+    "template_family_id": "SS-SUG-12",
+    "pair_id": null,
+    "turn_plan": [
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "cuisine": "Italian",
+              "location": "station"
+            }
+          }
+        ],
+        "turn": 1
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "ask_slot",
+            "slot": "max_price"
+          }
+        ],
+        "turn": 2
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "state",
+            "slots": {
+              "max_price": {
+                "value": 30,
+                "inclusive": true,
+                "wording": "under"
+              }
+            }
+          }
+        ],
+        "turn": 3
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "suggest",
+            "slot": "cuisine",
+            "value": "Mediterranean"
+          }
+        ],
+        "turn": 4
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "accept",
+            "target_turn": 4
+          }
+        ],
+        "turn": 5
+      },
+      {
+        "speaker": "bot",
+        "acts": [
+          {
+            "act": "acknowledge"
+          }
+        ],
+        "turn": 6
+      },
+      {
+        "speaker": "user",
+        "acts": [
+          {
+            "act": "request_recommendation"
+          }
+        ],
+        "turn": 7
+      }
+    ],
+    "hidden_user_goal": {
+      "cuisine": "Mediterranean",
+      "location": "station",
+      "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+      }
+    },
+    "clarification_answers": {},
+    "intended_decision": "RECOMMEND",
+    "intended_valid_ids": [
+      "R36",
+      "R39"
+    ],
+    "trap": "keeping the original cuisine -> R06 or R08",
+    "notes": null,
+    "conversion": {
+      "cuisine_map": {
+        "Thai": "Thai",
+        "Korean": "Korean",
+        "Mexican": "Mexican",
+        "Lebanese": "Mediterranean",
+        "Greek": "Italian",
+        "Ethiopian": "Indian",
+        "Vietnamese": "Japanese",
+        "Peruvian": "Chinese"
+      },
+      "location_map": {
+        "harbor": "station",
+        "campus": "mall"
+      },
+      "price_map": {},
+      "plan_changed": false
+    }
+  }
+]
