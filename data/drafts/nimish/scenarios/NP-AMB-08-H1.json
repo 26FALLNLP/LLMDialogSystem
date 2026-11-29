@@ -1,0 +1,144 @@
+{
+ "scenario_id": "NP-AMB-08-H1",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I need somewhere near the mall with vegetarian options."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Near the mall there's Italian, Mexican, and Chinese."
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "What else is there?"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "There's also Mediterranean and Thai."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Up to $25 per person."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Okay."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Let's go with the last one. Which place?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "ambiguous_reference",
+  "template_family_id": "NP-AMB-08",
+  "contrast_note": "'The last one' = Chinese (end of the first list) or Thai (end of the latest list).",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states location=mall, vegetarian=True"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant mentions cuisine options ['Italian', 'Mexican', 'Chinese']"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user ask for more options"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant mentions cuisine options ['Mediterranean', 'Thai']"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states max_price=25"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user 'the last one' = Chinese or Thai (UNRESOLVED cuisine); request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "-H1",
+  "hidden_user_goal": {
+   "location": "mall",
+   "vegetarian": true,
+   "max_price": 25,
+   "cuisine": "Chinese"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Chinese, please.",
+   "max_price": "No more than $25 per person.",
+   "location": "Near the mall.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "location": "mall",
+    "vegetarian": true,
+    "max_price": 25
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": [
+    {
+     "slot": "cuisine",
+     "turn": 7,
+     "expression": "the last one",
+     "interpretations": [
+      {
+       "cuisine": "Chinese"
+      },
+      {
+       "cuisine": "Thai"
+      }
+     ]
+    }
+   ]
+  },
+  "gold_decision": {
+   "should_ask": true,
+   "necessary_question": "cuisine@t7",
+   "any_other_question_is_unnecessary": true
+  },
+  "ambiguity_pair_id": "NP-AMB-08-hidden-target",
+  "draft_info": {
+   "converted_from": "NP-AMB-08",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "ASK",
+   "original_hidden": {
+    "cuisine": "Thai"
+   }
+  }
+ }
+}

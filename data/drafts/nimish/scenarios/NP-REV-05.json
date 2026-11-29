@@ -1,0 +1,139 @@
+{
+ "scenario_id": "NP-REV-05",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want Korean for dinner."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Which area?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Near the station."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Okay."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Hmm, I'll be at the mall by then, so somewhere by the mall makes more sense."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Which place do you recommend?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "revision",
+  "template_family_id": "NP-REV-05",
+  "contrast_note": " Trap: keeping the old requirement -> R26 or R28",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Korean, dinner=True"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states location=station"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user REVISES location -> mall (turn 3)"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [
+   {
+    "relation": "revise",
+    "source_turn": 5,
+    "target_turn": 3,
+    "slot": "location"
+   }
+  ],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "dinner": true,
+   "location": "mall"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Korean, please.",
+   "max_price": "No budget limit.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Korean",
+    "dinner": true,
+    "location": "mall"
+   },
+   "superseded": [
+    {
+     "slot": "location",
+     "value": "station",
+     "turn": 3,
+     "superseded_at": 5
+    }
+   ],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-REV-05",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

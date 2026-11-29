@@ -1,0 +1,164 @@
+{
+ "scenario_id": "NP-REV-12",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want somewhere near the station with vegetarian options."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "How about Indian? Would that work?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Sure, Indian sounds good."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Great. What's your budget?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Budget doesn't really matter."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Okay."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Hmm, on second thought, I'd rather have Chinese."
+   },
+   {
+    "turn": 8,
+    "speaker": "assistant",
+    "text": "No problem."
+   },
+   {
+    "turn": 9,
+    "speaker": "user",
+    "text": "What do you recommend?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "revision",
+  "template_family_id": "NP-REV-12",
+  "contrast_note": " Trap: keeping the accepted suggestion -> R21 or R23",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states location=station, vegetarian=True"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant PROPOSES cuisine=Indian"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user ACCEPTS suggestion from turn 2"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user no preference on max_price"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user REVISES cuisine -> Chinese (turn 3)"
+   },
+   {
+    "turn": 8,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 9,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [
+   {
+    "relation": "confirm",
+    "source_turn": 3,
+    "target_turn": 2
+   },
+   {
+    "relation": "revise",
+    "source_turn": 7,
+    "target_turn": 3,
+    "slot": "cuisine"
+   }
+  ],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "location": "station",
+   "vegetarian": true,
+   "cuisine": "Chinese"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Chinese, please.",
+   "max_price": "No budget limit.",
+   "location": "Near the station.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 9,
+   "active": {
+    "location": "station",
+    "vegetarian": true,
+    "cuisine": "Chinese"
+   },
+   "superseded": [
+    {
+     "slot": "cuisine",
+     "value": "Indian",
+     "turn": 3,
+     "superseded_at": 7
+    }
+   ],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-REV-12",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

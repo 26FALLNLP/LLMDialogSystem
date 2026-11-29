@@ -1,0 +1,161 @@
+{
+ "scenario_id": "NP-REV-03",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want Italian near the mall."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Sure. How much per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Under $20 if possible."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Anything else?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "It's for dinner."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "You know what, it's a special occasion. I can go up to $30."
+   },
+   {
+    "turn": 8,
+    "speaker": "assistant",
+    "text": "Nice."
+   },
+   {
+    "turn": 9,
+    "speaker": "user",
+    "text": "What do you recommend?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "revision",
+  "template_family_id": "NP-REV-03",
+  "contrast_note": " Trap: keeping the old requirement -> no valid restaurant",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Italian, location=mall"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=20"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states dinner=True"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user REVISES max_price -> 30 (turn 3)"
+   },
+   {
+    "turn": 8,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 9,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [
+   {
+    "relation": "revise",
+    "source_turn": 7,
+    "target_turn": 3,
+    "slot": "max_price"
+   }
+  ],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Italian",
+   "location": "mall",
+   "max_price": 30,
+   "dinner": true
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Italian, please.",
+   "max_price": "No more than $30 per person.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 9,
+   "active": {
+    "cuisine": "Italian",
+    "location": "mall",
+    "max_price": 30,
+    "dinner": true
+   },
+   "superseded": [
+    {
+     "slot": "max_price",
+     "value": 20,
+     "turn": 3,
+     "superseded_at": 7
+    }
+   ],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-REV-03",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

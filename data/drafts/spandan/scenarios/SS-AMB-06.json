@@ -1,0 +1,138 @@
+{
+ "scenario_id": "SS-AMB-06",
+ "author": "SS",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I'm in the mood for Japanese food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "There are Japanese options near the station and near the mall."
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "I need a place that's open for dinner."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Budget doesn't matter to me."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Understood."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Can you recommend a place over that side?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "ambiguous_reference",
+  "template_family_id": "SS-AMB-06",
+  "contrast_note": "",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Japanese"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant mentions location options ['station', 'mall']"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states dinner=True"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user no preference on max_price"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user 'over that side' = station or mall (UNRESOLVED location); request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "dinner": true,
+   "location": "station"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Japanese, please.",
+   "max_price": "No budget limit.",
+   "location": "Near the station.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Japanese",
+    "dinner": true
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": [
+    {
+     "slot": "location",
+     "turn": 7,
+     "expression": "over that side",
+     "interpretations": [
+      {
+       "location": "station"
+      },
+      {
+       "location": "mall"
+      }
+     ]
+    }
+   ]
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "SS-AMB-06",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

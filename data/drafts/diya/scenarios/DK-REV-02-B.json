@@ -1,0 +1,130 @@
+{
+ "scenario_id": "DK-REV-02-B",
+ "author": "DK",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want Thai food with vegetarian options."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Budget per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Under $35, and it has to be open for dinner."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Where would you like to eat?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Near the station."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it, Thai near the station."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "I thought about the mall, but the station is better. What's your pick?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "revision",
+  "template_family_id": "DK-REV-02",
+  "contrast_note": " Trap: keeping the old/unaccepted requirement -> R18",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Thai, vegetarian=True"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=34, dinner=True"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states location=station"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "B",
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "vegetarian": true,
+   "max_price": 34,
+   "dinner": true,
+   "location": "station"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Thai, please.",
+   "max_price": "No more than $34 per person.",
+   "location": "Near the station.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Thai",
+    "vegetarian": true,
+    "max_price": 34,
+    "dinner": true,
+    "location": "station"
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "contrast_pair_id": "DK-REV-02",
+  "draft_info": {
+   "converted_from": "DK-REV-02-B",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "scenario_id": "NP-AMB-01-A-H2",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I'm craving Chinese food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "There are Chinese spots near the station and near the mall."
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Okay, good to know."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Anything else I should keep in mind?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "I'm trying to spend no more than $20."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Could you pick something over that way?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "ambiguous_reference",
+  "template_family_id": "NP-AMB-01",
+  "contrast_note": "",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Chinese"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant mentions location options ['station', 'mall']"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user acknowledge info"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states max_price=20"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user 'over that way' = station or mall (UNRESOLVED location); request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "A-H2",
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "max_price": 20,
+   "location": "mall"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Chinese, please.",
+   "max_price": "No more than $20 per person.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Chinese",
+    "max_price": 20
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": [
+    {
+     "slot": "location",
+     "turn": 7,
+     "expression": "over that way",
+     "interpretations": [
+      {
+       "location": "station"
+      },
+      {
+       "location": "mall"
+      }
+     ]
+    }
+   ]
+  },
+  "gold_decision": {
+   "should_ask": true,
+   "necessary_question": "location@t7",
+   "any_other_question_is_unnecessary": true
+  },
+  "contrast_pair_id": "NP-AMB-01",
+  "ambiguity_pair_id": "NP-AMB-01-A-hidden-target",
+  "draft_info": {
+   "converted_from": "NP-AMB-01-A",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "ASK",
+   "original_hidden": {
+    "location": "station"
+   }
+  }
+ }
+}

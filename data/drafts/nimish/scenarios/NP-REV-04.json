@@ -1,0 +1,139 @@
+{
+ "scenario_id": "NP-REV-04",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "Looking for Indian near the mall."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "What's your budget per person?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "About $30 max."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Okay."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Can we bring that down to $25? Money's a bit tight this week."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Of course."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "What would you suggest?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "revision",
+  "template_family_id": "NP-REV-04",
+  "contrast_note": " Trap: keeping the old requirement -> R22",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Indian, location=mall"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks max_price"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states max_price=30"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user REVISES max_price -> 25 (turn 3)"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [
+   {
+    "relation": "revise",
+    "source_turn": 5,
+    "target_turn": 3,
+    "slot": "max_price"
+   }
+  ],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "mall",
+   "max_price": 25
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Indian, please.",
+   "max_price": "No more than $25 per person.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Indian",
+    "location": "mall",
+    "max_price": 25
+   },
+   "superseded": [
+    {
+     "slot": "max_price",
+     "value": 30,
+     "turn": 3,
+     "superseded_at": 5
+    }
+   ],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "NP-REV-04",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

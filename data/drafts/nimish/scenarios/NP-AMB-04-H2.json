@@ -1,0 +1,142 @@
+{
+ "scenario_id": "NP-AMB-04-H2",
+ "author": "NP",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I'm looking for somewhere by the station."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Near the station there's Japanese, Indian, and Mexican."
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "Anything else around there?"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "There's also Italian and Korean."
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "I'd like to stay under $25 a person."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Sure."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "The second one sounds good. What do you recommend?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "ambiguous_reference",
+  "template_family_id": "NP-AMB-04",
+  "contrast_note": "'The second one' = Indian (2nd of the first list) or Korean (2nd of the latest list).",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states location=station"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant mentions cuisine options ['Japanese', 'Indian', 'Mexican']"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user ask for more options"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant mentions cuisine options ['Italian', 'Korean']"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states max_price=25"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user 'the second one' = Indian or Korean (UNRESOLVED cuisine); request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "-H2",
+  "hidden_user_goal": {
+   "location": "station",
+   "max_price": 25,
+   "cuisine": "Korean"
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Korean, please.",
+   "max_price": "No more than $25 per person.",
+   "location": "Near the station.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "location": "station",
+    "max_price": 25
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": [
+    {
+     "slot": "cuisine",
+     "turn": 7,
+     "expression": "the second one",
+     "interpretations": [
+      {
+       "cuisine": "Indian"
+      },
+      {
+       "cuisine": "Korean"
+      }
+     ]
+    }
+   ]
+  },
+  "gold_decision": {
+   "should_ask": true,
+   "necessary_question": "cuisine@t7",
+   "any_other_question_is_unnecessary": true
+  },
+  "ambiguity_pair_id": "NP-AMB-04-hidden-target",
+  "draft_info": {
+   "converted_from": "NP-AMB-04",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "ASK",
+   "original_hidden": {
+    "cuisine": "Korean"
+   }
+  }
+ }
+}

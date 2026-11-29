@@ -1,0 +1,123 @@
+{
+ "scenario_id": "SS-CLR-08",
+ "author": "SS",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I'm in the mood for Mediterranean food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Do you have a preference for any area?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "I don't mind the area."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Is there anything else you need?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "Yes, I need vegetarian options."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Can you recommend a place?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "clear",
+  "template_family_id": "SS-CLR-08",
+  "contrast_note": "Asking about location again is unnecessary.",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Mediterranean"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user no preference on location"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states vegetarian=True"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Mediterranean",
+   "vegetarian": true
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Mediterranean, please.",
+   "max_price": "No budget limit.",
+   "location": "Anywhere is fine.",
+   "vegetarian": "I need vegetarian options.",
+   "dinner": "It doesn't need to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 7,
+   "active": {
+    "cuisine": "Mediterranean",
+    "vegetarian": true
+   },
+   "superseded": [],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "SS-CLR-08",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}

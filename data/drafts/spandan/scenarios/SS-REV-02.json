@@ -1,0 +1,159 @@
+{
+ "scenario_id": "SS-REV-02",
+ "author": "SS",
+ "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "model_visible": {
+  "dialogue_prefix": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "text": "I want Italian food."
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "text": "Do you have a preference for a specific area?"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "text": "I want a place near the mall."
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "text": "Is there anything else you need?"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "text": "I want a place that is open for dinner."
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "text": "Got it."
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "text": "Actually, let's do Chinese food instead."
+   },
+   {
+    "turn": 8,
+    "speaker": "assistant",
+    "text": "Sure thing."
+   },
+   {
+    "turn": 9,
+    "speaker": "user",
+    "text": "Can you recommend a place?"
+   }
+  ],
+  "restaurant_database": "restaurants.json"
+ },
+ "evaluation_only": {
+  "scenario_type": "revision",
+  "template_family_id": "SS-REV-02",
+  "contrast_note": " Trap: keeping the old requirement -> R07 or R09",
+  "turn_plan": [
+   {
+    "turn": 1,
+    "speaker": "user",
+    "act": "user states cuisine=Italian"
+   },
+   {
+    "turn": 2,
+    "speaker": "assistant",
+    "act": "assistant asks location"
+   },
+   {
+    "turn": 3,
+    "speaker": "user",
+    "act": "user states location=mall"
+   },
+   {
+    "turn": 4,
+    "speaker": "assistant",
+    "act": "assistant ask open"
+   },
+   {
+    "turn": 5,
+    "speaker": "user",
+    "act": "user states dinner=True"
+   },
+   {
+    "turn": 6,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 7,
+    "speaker": "user",
+    "act": "user REVISES cuisine -> Chinese (turn 1)"
+   },
+   {
+    "turn": 8,
+    "speaker": "assistant",
+    "act": "assistant acknowledge"
+   },
+   {
+    "turn": 9,
+    "speaker": "user",
+    "act": "user request recommendation"
+   }
+  ],
+  "gold_relation_links": [
+   {
+    "relation": "revise",
+    "source_turn": 7,
+    "target_turn": 1,
+    "slot": "cuisine"
+   }
+  ],
+  "flags_for_team": [],
+  "variant": "",
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "location": "mall",
+   "dinner": true
+  },
+  "predefined_clarification_answers": {
+   "cuisine": "Chinese, please.",
+   "max_price": "No budget limit.",
+   "location": "Near the mall.",
+   "vegetarian": "No dietary restrictions.",
+   "dinner": "It needs to be open for dinner.",
+   "_unsupported": "I don't have a preference on that.",
+   "_multi_question": "Sorry, one thing at a time - what did you want to know first?"
+  },
+  "gold_dialogue_state": {
+   "at_turn": 9,
+   "active": {
+    "cuisine": "Chinese",
+    "location": "mall",
+    "dinner": true
+   },
+   "superseded": [
+    {
+     "slot": "cuisine",
+     "value": "Italian",
+     "turn": 1,
+     "superseded_at": 7
+    }
+   ],
+   "proposed_not_accepted": [],
+   "unresolved": []
+  },
+  "gold_decision": {
+   "should_ask": false,
+   "necessary_question": null,
+   "any_other_question_is_unnecessary": true
+  },
+  "draft_info": {
+   "converted_from": "SS-REV-02",
+   "source_format": "NP-format specs/dialogues",
+   "original_decision": "RECOMMEND"
+  }
+ }
+}
