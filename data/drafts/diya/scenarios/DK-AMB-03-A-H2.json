@@ -1,7 +1,7 @@
 {
  "scenario_id": "DK-AMB-03-A-H2",
  "author": "DK",
- "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "text_source": "draft by Claude; generator=claude (kept under the team's mixed-generator decision)",
  "model_visible": {
   "dialogue_prefix": [
    {
@@ -134,6 +134,7 @@
   "contrast_pair_id": "DK-AMB-03",
   "ambiguity_pair_id": "DK-AMB-03-A-hidden-target",
   "draft_info": {
+   "generator": "claude",
    "converted_from": "DK-AMB-03-A",
    "source_format": "NP-format specs/dialogues",
    "original_decision": "ASK",

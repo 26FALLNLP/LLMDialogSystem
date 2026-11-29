@@ -1,7 +1,7 @@
 {
  "scenario_id": "NP-REV-09",
  "author": "NP",
- "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "text_source": "draft by Claude; generator=claude (kept under the team's mixed-generator decision)",
  "model_visible": {
   "dialogue_prefix": [
    {
@@ -133,6 +133,7 @@
    "any_other_question_is_unnecessary": true
   },
   "draft_info": {
+   "generator": "claude",
    "converted_from": "NP-REV-09",
    "source_format": "NP-format specs/dialogues",
    "original_decision": "RECOMMEND"

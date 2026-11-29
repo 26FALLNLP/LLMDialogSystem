@@ -1,7 +1,7 @@
 {
  "scenario_id": "SS-REV-10",
  "author": "SS",
- "text_source": "draft by Claude; wording to be regenerated with Qwen before testing",
+ "text_source": "generated with qwen2.5:7b via Ollama (prompt v2, v3, seeds recorded, digest 845dbda0ea48); human-verified; generator=qwen",
  "model_visible": {
   "dialogue_prefix": [
    {
@@ -163,6 +163,7 @@
    "any_other_question_is_unnecessary": true
   },
   "draft_info": {
+   "generator": "qwen",
    "converted_from": "SS-REV-10",
    "source_format": "NP-format specs/dialogues",
    "original_decision": "RECOMMEND"
