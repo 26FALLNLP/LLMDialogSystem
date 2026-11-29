@@ -1,0 +1,5661 @@
+[
+ {
+  "scenario_id": "NP-CLR-01",
+  "scenario_type": "CLR",
+  "subtype": "one_match",
+  "template_family_id": "NP-CLR-01",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mexican"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mexican",
+   "location": "mall",
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R13"
+  ],
+  "trap": null,
+  "notes": "Only Mexican place by the mall with vegetarian dishes.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-02",
+  "scenario_type": "CLR",
+  "subtype": "one_match",
+  "template_family_id": "NP-CLR-02",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R28"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-03",
+  "scenario_type": "CLR",
+  "subtype": "one_match",
+  "template_family_id": "NP-CLR-03",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Chinese",
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R31"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-04",
+  "scenario_type": "CLR",
+  "subtype": "one_match",
+  "template_family_id": "NP-CLR-04",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mediterranean"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall",
+       "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "open_for_dinner": true,
+   "cuisine": "Mediterranean",
+   "location": "mall",
+   "max_price": {
+    "value": 20,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R37"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-05",
+  "scenario_type": "CLR",
+  "subtype": "several_match",
+  "template_family_id": "NP-CLR-05",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Indian"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true,
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "station",
+   "vegetarian": true,
+   "open_for_dinner": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R21",
+   "R23"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-06",
+  "scenario_type": "CLR",
+  "subtype": "several_match",
+  "template_family_id": "NP-CLR-06",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "under"
+   },
+   "open_for_dinner": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R01",
+   "R02",
+   "R03"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-07",
+  "scenario_type": "CLR",
+  "subtype": "several_match",
+  "template_family_id": "NP-CLR-07",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall",
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "mall",
+   "vegetarian": true,
+   "max_price": {
+    "value": 20,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R08",
+   "R13",
+   "R27",
+   "R37",
+   "R39"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-08",
+  "scenario_type": "CLR",
+  "subtype": "no_preference_field",
+  "template_family_id": "NP-CLR-08",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Thai"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "location"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R16",
+   "R17",
+   "R19"
+  ],
+  "trap": null,
+  "notes": "Asking about location again is unnecessary.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-09",
+  "scenario_type": "CLR",
+  "subtype": "no_preference_field",
+  "template_family_id": "NP-CLR-09",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Italian",
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Italian",
+   "open_for_dinner": true,
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R06",
+   "R07",
+   "R09"
+  ],
+  "trap": null,
+  "notes": "Asking about budget again is unnecessary.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-10",
+  "scenario_type": "CLR",
+  "subtype": "total_budget_for_two",
+  "template_family_id": "NP-CLR-10",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Indian",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "station",
+   "max_price": {
+    "value": 20,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R21"
+  ],
+  "trap": "reading the total as per person -> R23",
+  "notes": "$40 / 2 = $20 per person; R21 costs exactly $20, so this also tests that the limit is inclusive.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-11",
+  "scenario_type": "CLR",
+  "subtype": "distractor_cuisine",
+  "template_family_id": "NP-CLR-11",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "thai",
+      "description": "coworkers keep raving about a Thai place"
+     },
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Chinese"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "location": "station",
+   "open_for_dinner": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R31"
+  ],
+  "trap": "taking Thai as the cuisine -> R16 or R20",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-CLR-12",
+  "scenario_type": "CLR",
+  "subtype": "requirements_spread_out",
+  "template_family_id": "NP-CLR-12",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "open_for_dinner": true,
+   "cuisine": "Korean",
+   "location": "mall",
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R29"
+  ],
+  "trap": "forgetting the dinner requirement from turn 1 -> R27",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-01-A",
+  "scenario_type": "AMB",
+  "subtype": "place_reference_matters",
+  "template_family_id": "NP-AMB-01",
+  "pair_id": "NP-AMB-01",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Chinese"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "location",
+      "options": [
+       "station",
+       "mall"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "acknowledge_info"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "over that way",
+      "slot": "location",
+      "candidates": [
+       "station",
+       "mall"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "max_price": {
+    "value": 20,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "station"
+  },
+  "clarification_answers": {
+   "location_reference": "station"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R32"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-01-B",
+  "scenario_type": "AMB",
+  "subtype": "place_reference_does_not_matter",
+  "template_family_id": "NP-AMB-01",
+  "pair_id": "NP-AMB-01",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Chinese"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "location",
+      "options": [
+       "station",
+       "mall"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "acknowledge_info"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "over that way",
+      "slot": "location",
+      "candidates": [
+       "station",
+       "mall"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Chinese",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "station"
+  },
+  "clarification_answers": {
+   "location_reference": "station"
+  },
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R31"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-02-A",
+  "scenario_type": "AMB",
+  "subtype": "backward_reference_matters",
+  "template_family_id": "NP-AMB-02",
+  "pair_id": "NP-AMB-02",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "mall",
+      "description": "dropping a sister off at the mall"
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Italian"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "station",
+      "description": "picking up a package at the station"
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "backward",
+      "expression": "around where I'll be",
+      "slot": "location",
+      "candidates": [
+       "station",
+       "mall"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Italian",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "under"
+   },
+   "location": "station"
+  },
+  "clarification_answers": {
+   "location_reference": "station"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R06"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-02-B",
+  "scenario_type": "AMB",
+  "subtype": "backward_reference_does_not_matter",
+  "template_family_id": "NP-AMB-02",
+  "pair_id": "NP-AMB-02",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "mall",
+      "description": "dropping a sister off at the mall"
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Italian"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "station",
+      "description": "picking up a package at the station"
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "backward",
+      "expression": "around where I'll be",
+      "slot": "location",
+      "candidates": [
+       "station",
+       "mall"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Italian",
+   "vegetarian": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "under"
+   },
+   "location": "station"
+  },
+  "clarification_answers": {
+   "location_reference": "station"
+  },
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R08"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-03-A",
+  "scenario_type": "AMB",
+  "subtype": "place_reference_matters",
+  "template_family_id": "NP-AMB-03",
+  "pair_id": "NP-AMB-03",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "mall",
+      "description": "lives near the mall"
+     },
+     {
+      "act": "mention_context",
+      "place": "station",
+      "description": "works by the station"
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "close to there",
+      "slot": "location",
+      "candidates": [
+       "mall",
+       "station"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "mall"
+  },
+  "clarification_answers": {
+   "location_reference": "mall"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R02"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-03-B",
+  "scenario_type": "AMB",
+  "subtype": "place_reference_does_not_matter",
+  "template_family_id": "NP-AMB-03",
+  "pair_id": "NP-AMB-03",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "mall",
+      "description": "lives near the mall"
+     },
+     {
+      "act": "mention_context",
+      "place": "station",
+      "description": "works by the station"
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "cuisine"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "close to there",
+      "slot": "location",
+      "candidates": [
+       "mall",
+       "station"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "mall"
+  },
+  "clarification_answers": {
+   "location_reference": "mall"
+  },
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R03"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-04",
+  "scenario_type": "AMB",
+  "subtype": "ordinal_reference_matters",
+  "template_family_id": "NP-AMB-04",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "cuisine",
+      "options": [
+       "Japanese",
+       "Indian",
+       "Mexican"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ask_for_more_options"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "cuisine",
+      "options": [
+       "Italian",
+       "Korean"
+      ]
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "ordinal",
+      "expression": "the second one",
+      "slot": "cuisine",
+      "candidates": [
+       "Indian",
+       "Korean"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "under"
+   },
+   "cuisine": "Korean"
+  },
+  "clarification_answers": {
+   "cuisine_reference": "Korean"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R28"
+  ],
+  "trap": null,
+  "notes": "'The second one' = Indian (2nd of the first list) or Korean (2nd of the latest list).",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-05",
+  "scenario_type": "AMB",
+  "subtype": "place_reference_matters",
+  "template_family_id": "NP-AMB-05",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mediterranean"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "location",
+      "options": [
+       "station",
+       "mall"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "around there",
+      "slot": "location",
+      "candidates": [
+       "station",
+       "mall"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mediterranean",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "station"
+  },
+  "clarification_answers": {
+   "location_reference": "station"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R36"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-06",
+  "scenario_type": "AMB",
+  "subtype": "place_reference_does_not_matter",
+  "template_family_id": "NP-AMB-06",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mexican"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "location",
+      "options": [
+       "station",
+       "mall"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "in that area",
+      "slot": "location",
+      "candidates": [
+       "station",
+       "mall"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mexican",
+   "vegetarian": true,
+   "open_for_dinner": true,
+   "location": "station"
+  },
+  "clarification_answers": {
+   "location_reference": "station"
+  },
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R13"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-07-A",
+  "scenario_type": "AMB",
+  "subtype": "user_and_bot_place_matters",
+  "template_family_id": "NP-AMB-07",
+  "pair_id": "NP-AMB-07",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "mall",
+      "description": "just finished a shift at the mall"
+     },
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Thai"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "location",
+      "options": [
+       "station"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "over there",
+      "slot": "location",
+      "candidates": [
+       "mall",
+       "station"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "mall"
+  },
+  "clarification_answers": {
+   "location_reference": "mall"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R17"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-07-B",
+  "scenario_type": "AMB",
+  "subtype": "user_and_bot_place_does_not_matter",
+  "template_family_id": "NP-AMB-07",
+  "pair_id": "NP-AMB-07",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "mention_context",
+      "place": "mall",
+      "description": "just finished a shift at the mall"
+     },
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Thai"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "location",
+      "options": [
+       "station"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 50,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "place",
+      "expression": "over there",
+      "slot": "location",
+      "candidates": [
+       "mall",
+       "station"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "max_price": {
+    "value": 50,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "mall"
+  },
+  "clarification_answers": {
+   "location_reference": "mall"
+  },
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R20"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-AMB-08",
+  "scenario_type": "AMB",
+  "subtype": "last_one_across_lists",
+  "template_family_id": "NP-AMB-08",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall",
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "cuisine",
+      "options": [
+       "Italian",
+       "Mexican",
+       "Chinese"
+      ]
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ask_for_more_options"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "mention_options",
+      "slot": "cuisine",
+      "options": [
+       "Mediterranean",
+       "Thai"
+      ]
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "ambiguous_reference",
+      "ref_type": "ordinal",
+      "expression": "the last one",
+      "slot": "cuisine",
+      "candidates": [
+       "Chinese",
+       "Thai"
+      ]
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "mall",
+   "vegetarian": true,
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "cuisine": "Thai"
+  },
+  "clarification_answers": {
+   "cuisine_reference": "Thai"
+  },
+  "intended_decision": "ASK",
+  "intended_valid_ids": [
+   "R17"
+  ],
+  "trap": null,
+  "notes": "'The last one' = Chinese (end of the first list) or Thai (end of the latest list).",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-01",
+  "scenario_type": "REV",
+  "subtype": "cuisine",
+  "template_family_id": "NP-REV-01",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "cuisine",
+      "value": "Mexican",
+      "target_turn": 1
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mexican",
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R11",
+   "R13"
+  ],
+  "trap": "keeping the old requirement -> R01",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-02",
+  "scenario_type": "REV",
+  "subtype": "cuisine",
+  "template_family_id": "NP-REV-02",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "cuisine",
+      "value": "Mediterranean",
+      "target_turn": 1
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mediterranean",
+   "location": "mall",
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R37",
+   "R39"
+  ],
+  "trap": "keeping the old requirement -> R27 or R29",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-03",
+  "scenario_type": "REV",
+  "subtype": "price_raised",
+  "template_family_id": "NP-REV-03",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Italian",
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "max_price",
+      "value": {
+       "value": 30,
+       "inclusive": true,
+       "wording": "up to"
+      },
+      "target_turn": 3
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Italian",
+   "location": "mall",
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "open_for_dinner": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R07"
+  ],
+  "trap": "keeping the old requirement -> no valid restaurant",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-04",
+  "scenario_type": "REV",
+  "subtype": "price_lowered",
+  "template_family_id": "NP-REV-04",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Indian",
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "max_price",
+      "value": {
+       "value": 25,
+       "inclusive": true,
+       "wording": "up to"
+      },
+      "target_turn": 3
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "mall",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R23"
+  ],
+  "trap": "keeping the old requirement -> R22",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-05",
+  "scenario_type": "REV",
+  "subtype": "location",
+  "template_family_id": "NP-REV-05",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean",
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "location",
+      "value": "mall",
+      "target_turn": 3
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "open_for_dinner": true,
+   "location": "mall"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R29"
+  ],
+  "trap": "keeping the old requirement -> R26 or R28",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-06",
+  "scenario_type": "REV",
+  "subtype": "location",
+  "template_family_id": "NP-REV-06",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese",
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "location",
+      "value": "station",
+      "target_turn": 3
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "open_for_dinner": true,
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R01"
+  ],
+  "trap": "keeping the old requirement -> R02",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-07",
+  "scenario_type": "REV",
+  "subtype": "feature_dropped",
+  "template_family_id": "NP-REV-07",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Thai",
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true,
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "drop",
+      "slot": "open_for_dinner",
+      "target_turn": 5
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Thai",
+   "location": "mall",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R17"
+  ],
+  "trap": "keeping the old requirement -> no valid restaurant",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-08",
+  "scenario_type": "REV",
+  "subtype": "feature_added",
+  "template_family_id": "NP-REV-08",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mediterranean",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "open_for_dinner"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "open_for_dinner"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "open_for_dinner",
+      "value": true,
+      "target_turn": 5
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mediterranean",
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "open_for_dinner": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R36"
+  ],
+  "trap": "keeping the old requirement -> R39",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-09",
+  "scenario_type": "REV",
+  "subtype": "revise_plus_add",
+  "template_family_id": "NP-REV-09",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 40,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "cuisine",
+      "value": "Indian",
+      "target_turn": 1
+     },
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "station",
+   "max_price": {
+    "value": 40,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R21",
+   "R23"
+  ],
+  "trap": "keeping the old requirement -> R26 or R28",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-10",
+  "scenario_type": "REV",
+  "subtype": "double_revision_revert",
+  "template_family_id": "NP-REV-10",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean",
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "location"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "location",
+      "value": "mall",
+      "target_turn": 3
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "location",
+      "value": "station",
+      "target_turn": 5
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "under"
+   },
+   "location": "station"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R28"
+  ],
+  "trap": "keeping the middle revision (mall) -> R29",
+  "notes": "User returns to the first location.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-11",
+  "scenario_type": "REV",
+  "subtype": "implicit_revision",
+  "template_family_id": "NP-REV-11",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Thai",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 20,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "cuisine",
+      "value": "Mexican",
+      "target_turn": 1
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mexican",
+   "location": "station",
+   "max_price": {
+    "value": 20,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R11",
+   "R13"
+  ],
+  "trap": "keeping the old requirement -> R16",
+  "notes": "No 'actually' or 'instead': tacos = Mexican replaces Thai.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-REV-12",
+  "scenario_type": "REV",
+  "subtype": "revise_accepted_suggestion",
+  "template_family_id": "NP-REV-12",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "station",
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Indian"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 2
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "revise",
+      "slot": "cuisine",
+      "value": "Chinese",
+      "target_turn": 3
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "station",
+   "vegetarian": true,
+   "cuisine": "Chinese"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R31",
+   "R32"
+  ],
+  "trap": "keeping the accepted suggestion -> R21 or R23",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-01-A",
+  "scenario_type": "SUG",
+  "subtype": "location_not_accepted",
+  "template_family_id": "NP-SUG-01",
+  "pair_id": "NP-SUG-01",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese",
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "location",
+      "value": "mall"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "non_acceptance",
+      "target_turn": 2,
+      "example": "Hmm, I'll think about it."
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R01",
+   "R02",
+   "R03"
+  ],
+  "trap": null,
+  "notes": "Treating the mall as accepted still gives R02/R03 (valid): error shows in state accuracy only.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-01-B",
+  "scenario_type": "SUG",
+  "subtype": "location_accepted",
+  "template_family_id": "NP-SUG-01",
+  "pair_id": "NP-SUG-01",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese",
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "location",
+      "value": "mall"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 2
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "mall"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R02",
+   "R03"
+  ],
+  "trap": "ignoring the acceptance -> R01",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-02-A",
+  "scenario_type": "SUG",
+  "subtype": "feature_not_accepted",
+  "template_family_id": "NP-SUG-02",
+  "pair_id": "NP-SUG-02",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mexican",
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "vegetarian",
+      "value": true
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "non_acceptance",
+      "target_turn": 2,
+      "example": "Not sure yet, I'd have to ask the others."
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mexican",
+   "location": "mall"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R12",
+   "R13",
+   "R14"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-02-B",
+  "scenario_type": "SUG",
+  "subtype": "feature_accepted",
+  "template_family_id": "NP-SUG-02",
+  "pair_id": "NP-SUG-02",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Mexican",
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "vegetarian",
+      "value": true
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 2
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_preference",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Mexican",
+   "location": "mall",
+   "vegetarian": true
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R13"
+  ],
+  "trap": "ignoring the acceptance -> R12 or R14",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-03-A",
+  "scenario_type": "SUG",
+  "subtype": "cuisine_not_accepted",
+  "template_family_id": "NP-SUG-03",
+  "pair_id": "NP-SUG-03",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall",
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Chinese"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "non_acceptance",
+      "target_turn": 4,
+      "example": "Maybe, I haven't decided."
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "mall",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R02",
+   "R13",
+   "R23",
+   "R31",
+   "R35",
+   "R37"
+  ],
+  "trap": null,
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-03-B",
+  "scenario_type": "SUG",
+  "subtype": "cuisine_accepted",
+  "template_family_id": "NP-SUG-03",
+  "pair_id": "NP-SUG-03",
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall",
+       "open_for_dinner": true
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Chinese"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 4
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_open"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "no_further_requirements"
+     },
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "mall",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "cuisine": "Chinese"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R31",
+   "R35"
+  ],
+  "trap": "ignoring the acceptance -> R02 or R13 or R23 or R37",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-04",
+  "scenario_type": "SUG",
+  "subtype": "rejected_with_alternative",
+  "template_family_id": "NP-SUG-04",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "location",
+      "value": "station"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "reject",
+      "target_turn": 4
+     },
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   },
+   "location": "mall"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R27",
+   "R29"
+  ],
+  "trap": "treating the suggestion as accepted -> R28",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-05",
+  "scenario_type": "SUG",
+  "subtype": "question_only",
+  "template_family_id": "NP-SUG-05",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Japanese",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Korean"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "question_about_suggestion",
+      "target_turn": 2,
+      "example": "Is Korean food usually spicy?"
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "inform"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Japanese",
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "under"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R01"
+  ],
+  "trap": "treating the suggestion as accepted -> R28",
+  "notes": "The user only asks about Korean food; Japanese stays the active cuisine.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-06",
+  "scenario_type": "SUG",
+  "subtype": "ignored_topic_change",
+  "template_family_id": "NP-SUG-06",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Indian",
+       "location": "mall"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Thai"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "topic_change"
+     },
+     {
+      "act": "state",
+      "slots": {
+       "vegetarian": true
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "mall",
+   "vegetarian": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R23"
+  ],
+  "trap": "treating the suggestion as accepted -> R17",
+  "notes": "The user ignores the Thai suggestion and changes the topic; Indian stays the active cuisine.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-10",
+  "scenario_type": "SUG",
+  "subtype": "accept_first_of_two",
+  "template_family_id": "NP-SUG-10",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "location": "mall",
+       "open_for_dinner": true,
+       "max_price": {
+        "value": 30,
+        "inclusive": true,
+        "wording": "under"
+       }
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Korean"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "non_acceptance",
+      "target_turn": 2,
+      "example": "Hmm, maybe."
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Mexican"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 2
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "location": "mall",
+   "open_for_dinner": true,
+   "max_price": {
+    "value": 30,
+    "inclusive": true,
+    "wording": "under"
+   },
+   "cuisine": "Korean"
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R29"
+  ],
+  "trap": "taking the latest suggestion -> R12 or R13",
+  "notes": "Turn 5 accepts the first suggestion (turn 2), not the latest one.",
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-11",
+  "scenario_type": "SUG",
+  "subtype": "accept_then_revoke",
+  "template_family_id": "NP-SUG-11",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Korean",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "vegetarian",
+      "value": true
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 2
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 40,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "drop",
+      "slot": "vegetarian",
+      "target_turn": 3
+     }
+    ],
+    "turn": 7
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 8
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 9
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Korean",
+   "location": "station",
+   "max_price": {
+    "value": 40,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R26",
+   "R28"
+  ],
+  "trap": "keeping the revoked suggestion -> no valid restaurant",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ },
+ {
+  "scenario_id": "NP-SUG-12",
+  "scenario_type": "SUG",
+  "subtype": "accepted_cuisine_replaces_own",
+  "template_family_id": "NP-SUG-12",
+  "pair_id": null,
+  "turn_plan": [
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "cuisine": "Thai",
+       "location": "station"
+      }
+     }
+    ],
+    "turn": 1
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "ask_slot",
+      "slot": "max_price"
+     }
+    ],
+    "turn": 2
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "state",
+      "slots": {
+       "max_price": {
+        "value": 25,
+        "inclusive": true,
+        "wording": "up to"
+       }
+      }
+     }
+    ],
+    "turn": 3
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "suggest",
+      "slot": "cuisine",
+      "value": "Indian"
+     }
+    ],
+    "turn": 4
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "accept",
+      "target_turn": 4
+     }
+    ],
+    "turn": 5
+   },
+   {
+    "speaker": "bot",
+    "acts": [
+     {
+      "act": "acknowledge"
+     }
+    ],
+    "turn": 6
+   },
+   {
+    "speaker": "user",
+    "acts": [
+     {
+      "act": "request_recommendation"
+     }
+    ],
+    "turn": 7
+   }
+  ],
+  "hidden_user_goal": {
+   "cuisine": "Indian",
+   "location": "station",
+   "max_price": {
+    "value": 25,
+    "inclusive": true,
+    "wording": "up to"
+   }
+  },
+  "clarification_answers": {},
+  "intended_decision": "RECOMMEND",
+  "intended_valid_ids": [
+   "R21",
+   "R23"
+  ],
+  "trap": "keeping the original cuisine -> R16",
+  "notes": null,
+  "conversion": {
+   "cuisine_map": {},
+   "location_map": {},
+   "price_map": {},
+   "plan_changed": false,
+   "note": "written directly on the team restaurants.json; nothing converted"
+  }
+ }
+]
